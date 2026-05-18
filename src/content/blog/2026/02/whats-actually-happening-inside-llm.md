@@ -1,5 +1,5 @@
 ---
-title: What’s Actually Happening Inside an LLM? Lessons from MIT’s Intro to Deep Learning
+title: Inside an LLM - Lessons from MIT’s Intro to Deep Learning
 pubDate: "2026-02-09T21:21:00Z"
 description: ""
 legacyPath: /2026/02/whats-actually-happening-inside-llm.html
