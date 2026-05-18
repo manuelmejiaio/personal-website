@@ -1,0 +1,137 @@
+---
+import {
+  workIntro,
+  featuredRoles,
+  earlierRoles,
+  speakingEntries,
+  recognition,
+  linkedInUrl,
+} from '../data/work'
+
+function formatRange(start: string, end: string | 'Present') {
+  return end === 'Present' ? `${start} – Present` : `${start} – ${end}`
+}
+---
+
+<article class="work-page">
+  <header class="work-page__header">
+    <h1 class="work-page__title">Work</h1>
+    <div class="work-page__intro">
+      {workIntro.map((paragraph) => (
+        <p>{paragraph}</p>
+      ))}
+    </div>
+  </header>
+
+  <section class="work-page__roles" aria-label="Experience">
+    {
+      featuredRoles.map((role) => (
+        <article class="work-role" id={role.id}>
+          <header class="work-role__header">
+            <div class="work-role__meta">
+              <h2 class="work-role__company">
+                {role.companyUrl ? (
+                  <a href={role.companyUrl} target="_blank" rel="noopener">
+                    {role.company}
+                  </a>
+                ) : (
+                  role.company
+                )}
+              </h2>
+              <p class="work-role__title">{role.title}</p>
+              {role.location ? <p class="work-role__location">{role.location}</p> : null}
+              <p class="work-role__dates">
+                <time>{formatRange(role.start, role.end)}</time>
+              </p>
+            </div>
+          </header>
+          <div class="work-role__narrative">
+            {role.narrative.map((paragraph) => (
+              <p>{paragraph}</p>
+            ))}
+          </div>
+          {role.relatedPosts && role.relatedPosts.length > 0 ? (
+            <aside class="work-role__related">
+              <p class="work-role__related-label">Related reading</p>
+              <ul>
+                {role.relatedPosts.map((post) => (
+                  <li>
+                    <a href={post.href}>{post.label}</a>
+                  </li>
+                ))}
+              </ul>
+            </aside>
+          ) : null}
+        </article>
+      ))
+    }
+  </section>
+
+  <details class="work-earlier">
+    <summary class="work-earlier__summary">Earlier roles</summary>
+    <ul class="work-earlier__list">
+      {
+        earlierRoles.map((role) => (
+          <li class="work-earlier__item">
+            <p class="work-earlier__heading">
+              <strong>{role.title}</strong>
+              {' · '}
+              {role.company}
+              <span class="work-earlier__dates">
+                ({formatRange(role.start, role.end)})
+              </span>
+            </p>
+            {role.narrative.map((paragraph) => (
+              <p class="work-earlier__text">{paragraph}</p>
+            ))}
+          </li>
+        ))
+      }
+    </ul>
+  </details>
+
+  <section class="work-speaking" aria-label="Speaking and recognition">
+    <h2 class="work-speaking__title">Speaking & recognition</h2>
+    <ul class="work-speaking__list">
+      {
+        speakingEntries.map((entry) => (
+          <li>
+            <p class="work-speaking__talk">
+              <strong>
+                {entry.href ? (
+                  <a
+                    class="work-speaking__talk-link"
+                    href={entry.href}
+                    {...(entry.href.startsWith('http')
+                      ? { target: '_blank', rel: 'noopener' }
+                      : {})}
+                  >
+                    {entry.title}
+                  </a>
+                ) : (
+                  entry.title
+                )}
+              </strong>
+              {' — '}
+              {entry.event} ({entry.year})
+            </p>
+          </li>
+        ))
+      }
+      <li>
+        <p class="work-speaking__talk">
+          <strong>{recognition.title}</strong>
+          {' — '}
+          {recognition.organization} ({recognition.year})
+        </p>
+      </li>
+    </ul>
+  </section>
+
+  <footer class="work-page__footer">
+    <p>
+      <a href={linkedInUrl} target="_blank" rel="noopener">Full profile on LinkedIn →</a>
+    </p>
+    <a class="work-page__back" href="/">← Home</a>
+  </footer>
+</article>

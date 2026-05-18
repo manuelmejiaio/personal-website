@@ -2,6 +2,7 @@
 import ThemeToggle from './ThemeToggle.astro'
 
 const onHome = Astro.url.pathname === '/'
+const onWork = Astro.url.pathname === '/work' || Astro.url.pathname.startsWith('/work/')
 const onBlog = Astro.url.pathname === '/blog' || Astro.url.pathname.startsWith('/blog/')
 ---
 <nav class="site-nav" aria-label="Main">
@@ -13,6 +14,9 @@ const onBlog = Astro.url.pathname === '/blog' || Astro.url.pathname.startsWith('
         </li>
         <li>
           <a href="/blog" {...(onBlog ? { 'aria-current': 'page' } : {})}>Blog</a>
+        </li>
+        <li>
+          <a href="/work" {...(onWork ? { 'aria-current': 'page' } : {})}>Work</a>
         </li>
       </ul>
     </div>

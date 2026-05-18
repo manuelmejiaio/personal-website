@@ -469,6 +469,246 @@ html *::-moz-selection {
   color: var(--brand-hover);
 }
 
+/* —— Work page —— */
+.work-panel {
+  width: 100%;
+}
+
+.work-page {
+  color: var(--text);
+}
+
+.work-page__title {
+  margin: 0 0 1.25rem;
+  font-size: 2.5rem;
+  line-height: 1.2;
+  font-weight: 700;
+  text-align: center;
+  color: var(--brand);
+}
+
+.work-page__intro {
+  margin: 0 0 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.work-page__intro p {
+  margin: 0 0 1rem;
+  color: var(--muted);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+.work-page__intro p:last-child {
+  margin-bottom: 0;
+}
+
+.work-page__roles {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.work-role {
+  margin: 0;
+  padding-left: 1rem;
+  border-left: 3px solid var(--brand);
+}
+
+.work-role__company {
+  margin: 0 0 0.25rem;
+  font-size: 1.375rem;
+  line-height: 1.3;
+  font-weight: 700;
+}
+
+.work-role__company a {
+  color: var(--brand);
+  text-decoration: none;
+}
+
+.work-role__company a:hover {
+  color: var(--brand-hover);
+  text-decoration: underline;
+}
+
+.work-role__title {
+  margin: 0 0 0.15rem;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.work-role__location,
+.work-role__dates {
+  margin: 0;
+  font-size: 0.9375rem;
+  color: var(--muted);
+}
+
+.work-role__narrative {
+  margin-top: 1rem;
+}
+
+.work-role__narrative p {
+  margin: 0 0 0.85rem;
+  line-height: 1.65;
+}
+
+.work-role__narrative p:last-child {
+  margin-bottom: 0;
+}
+
+.work-role__related {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px dashed var(--border);
+}
+
+.work-role__related-label {
+  margin: 0 0 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+.work-role__related ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.work-role__related li {
+  margin: 0 0 0.35rem;
+}
+
+.work-earlier {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.work-earlier__summary {
+  cursor: pointer;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--brand);
+  list-style: none;
+}
+
+.work-earlier__summary::-webkit-details-marker {
+  display: none;
+}
+
+.work-earlier__summary::before {
+  content: '▸ ';
+  display: inline-block;
+  transition: transform 0.15s ease;
+}
+
+.work-earlier[open] .work-earlier__summary::before {
+  transform: rotate(90deg);
+}
+
+.work-earlier__list {
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.work-earlier__item {
+  margin: 0 0 1.25rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.work-earlier__item:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.work-earlier__heading {
+  margin: 0 0 0.35rem;
+  font-size: 1rem;
+  line-height: 1.45;
+  color: var(--text);
+}
+
+.work-earlier__dates {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.work-earlier__text {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.work-speaking {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.work-speaking__title {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--brand);
+}
+
+.work-speaking__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.work-speaking__list > li {
+  margin: 0 0 1rem;
+}
+
+.work-speaking__talk {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.work-speaking__talk-link {
+  color: var(--brand);
+  text-decoration: none;
+}
+
+.work-speaking__talk-link:hover {
+  color: var(--brand-hover);
+  text-decoration: underline;
+}
+
+.work-page__footer {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+  text-align: center;
+}
+
+.work-page__footer p {
+  margin: 0 0 1rem;
+}
+
+.work-page__back {
+  font-size: 1.25rem;
+  color: var(--brand);
+  text-decoration: none;
+}
+
+.work-page__back:hover {
+  color: var(--brand-hover);
+}
+
 /* —— Links (default + back) —— */
 a {
   color: var(--brand);
