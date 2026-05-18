@@ -2,8 +2,6 @@
 title: "Boilerplate: Vue.js + ASP.NET MVC 5"
 pubDate: "2018-07-19T19:28:00.002Z"
 description: ""
-legacyPath: /2018/07/boilerplate-vuejs-aspnet-mvc-5.html
-canonicalPath: /blog/2018/07/boilerplate-vuejs-aspnet-mvc-5
 ---
 
 [![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2PhCSFGFjEAPIR02k4o3NlgHJfXJDTL6Q4ovJ9R0xcyNeBPjxx7Tq6OWeCkY3YcI5N9tAeiVANGW-OmOK0gBEYrWVEftwMVyZWnvyq4euIVVCNevD40rwGZP-SZCqpRxCJay3i6nu3Nc/s320/vuejs+%252B+netmvc+5.png)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2PhCSFGFjEAPIR02k4o3NlgHJfXJDTL6Q4ovJ9R0xcyNeBPjxx7Tq6OWeCkY3YcI5N9tAeiVANGW-OmOK0gBEYrWVEftwMVyZWnvyq4euIVVCNevD40rwGZP-SZCqpRxCJay3i6nu3Nc/s1600/vuejs+%252B+netmvc+5.png)

@@ -6,8 +6,6 @@ const blog = defineCollection({
     title: z.string(),
     pubDate: z.coerce.date(),
     description: z.string().optional().default(''),
-    legacyPath: z.string(),
-    canonicalPath: z.string(),
     featured: z.boolean().optional().default(false),
   }),
 })

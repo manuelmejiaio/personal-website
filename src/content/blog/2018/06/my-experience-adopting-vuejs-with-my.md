@@ -2,8 +2,6 @@
 title: My experience adopting Vue.js with my coworkers
 pubDate: "2018-06-19T19:32:00.001Z"
 description: ""
-legacyPath: /2018/06/my-experience-adopting-vuejs-with-my.html
-canonicalPath: /blog/2018/06/my-experience-adopting-vuejs-with-my
 ---
 
 [![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvYVi-xlWbYOdokkwpf5t9JC_VqUvPUXPw7nwxuUmyx0EhRAoOCySd0ghVjvYMtay5-EJVV8KQaefMhXK1ymrQdreZZXgHyBLImsG0o0tbcH5_fAmqVgbc_XJ25nooKtSKgaPwMmQJr0M/s320/vuejs.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvYVi-xlWbYOdokkwpf5t9JC_VqUvPUXPw7nwxuUmyx0EhRAoOCySd0ghVjvYMtay5-EJVV8KQaefMhXK1ymrQdreZZXgHyBLImsG0o0tbcH5_fAmqVgbc_XJ25nooKtSKgaPwMmQJr0M/s1600/vuejs.jpg)

@@ -4,6 +4,8 @@ Personal site and blog — [manuelmejia.io](https://manuelmejia.io)
 
 Built with [Astro](https://astro.build/).
 
+The home page lists posts marked `featured: true` in frontmatter.
+
 ## Project setup
 
 ```bash

@@ -2,8 +2,6 @@
 title: Vue.js Google Sign-In button
 pubDate: "2018-11-26T18:24:00.001Z"
 description: ""
-legacyPath: /2018/11/vuejs-google-sign-in-button.html
-canonicalPath: /blog/2018/11/vuejs-google-sign-in-button
 ---
 
 [![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEioI1gap6PCAs3mFql0R8jd87stpdvQ53lkCcBjFRKIjiw5GxbCMZmR6OfK4ZyOUvWxMzu8AGqDBb5_lR_oUJF5JdADYwGZXuxEGZbQRRo4lhLZrq9JrNOCQb_QdTXou5hi6eub9cdwQhw/s200/manuelmejiajr-vue-google-signin-button.png)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEioI1gap6PCAs3mFql0R8jd87stpdvQ53lkCcBjFRKIjiw5GxbCMZmR6OfK4ZyOUvWxMzu8AGqDBb5_lR_oUJF5JdADYwGZXuxEGZbQRRo4lhLZrq9JrNOCQb_QdTXou5hi6eub9cdwQhw/s1600/manuelmejiajr-vue-google-signin-button.png)

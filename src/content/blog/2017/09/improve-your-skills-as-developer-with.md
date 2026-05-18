@@ -2,8 +2,6 @@
 title: Improve your skills as developer with Code Katas
 pubDate: "2017-09-02T23:59:00.002Z"
 description: ""
-legacyPath: /2017/09/improve-your-skills-as-developer-with.html
-canonicalPath: /blog/2017/09/improve-your-skills-as-developer-with
 ---
 
 [![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi04MMAyOPNp0gfYkKRD-OAzqeZQLSgEILbP2yzfnitx0OaAQYWpGpc_Y5tP1z-K1Kd1G62uzty5uraU-CVf9P4mgbTSUiADEcDmdTGNdabRxRVakwEFqQNp9MgWM49zyZponGuvRL1HPc/s320/enter-the-dragon-original1.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi04MMAyOPNp0gfYkKRD-OAzqeZQLSgEILbP2yzfnitx0OaAQYWpGpc_Y5tP1z-K1Kd1G62uzty5uraU-CVf9P4mgbTSUiADEcDmdTGNdabRxRVakwEFqQNp9MgWM49zyZponGuvRL1HPc/s1600/enter-the-dragon-original1.jpg)

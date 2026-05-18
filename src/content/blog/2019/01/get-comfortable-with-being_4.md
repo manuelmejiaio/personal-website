@@ -2,8 +2,6 @@
 title: Get comfortable with being uncomfortable. (Learning technique)
 pubDate: "2019-01-04T18:48:00.002Z"
 description: ""
-legacyPath: /2019/01/get-comfortable-with-being_4.html
-canonicalPath: /blog/2019/01/get-comfortable-with-being_4
 featured: true
 ---
 

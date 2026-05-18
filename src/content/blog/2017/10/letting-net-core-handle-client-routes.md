@@ -2,8 +2,6 @@
 title: .NET Core handling Client-Side Routes
 pubDate: "2017-10-30T18:44:00.001Z"
 description: ""
-legacyPath: /2017/10/letting-net-core-handle-client-routes.html
-canonicalPath: /blog/2017/10/letting-net-core-handle-client-routes
 ---
 
 [![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdivHE8XioJXmALRcWPcV3ImYUdddicf4Msnv31cuiyB932q-cNALvsEqAnVtw00XRvf23TOvpKPbccJ1srMcOIRy_2Wp3HC8wquTuj4ScNAQ2FpI8hRHboMEQsfHbNLcFznUH4BboZJY/s320/f73.png)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdivHE8XioJXmALRcWPcV3ImYUdddicf4Msnv31cuiyB932q-cNALvsEqAnVtw00XRvf23TOvpKPbccJ1srMcOIRy_2Wp3HC8wquTuj4ScNAQ2FpI8hRHboMEQsfHbNLcFznUH4BboZJY/s1600/f73.png)

@@ -2,8 +2,6 @@
 title: Books you must read as a Developer
 pubDate: "2017-07-11T18:11:00.001Z"
 description: ""
-legacyPath: /2017/07/books-you-must-read-as-developer.html
-canonicalPath: /blog/2017/07/books-you-must-read-as-developer
 ---
 
 [![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgl9AUfRPy3RstWf5Jb60AkA1bwIwjnxHsFiYCT0ru8y9-05UWwrhSDfqiMwcwj4t-lrEQmUYCoYuHnH8rqe9slKfo51yK9H0w4VKZIzbZLZVgxfW8yVQfoadIhyphenhyphen4p_PWKDcLdMAzRf_RA/s320/allthebooks.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgl9AUfRPy3RstWf5Jb60AkA1bwIwjnxHsFiYCT0ru8y9-05UWwrhSDfqiMwcwj4t-lrEQmUYCoYuHnH8rqe9slKfo51yK9H0w4VKZIzbZLZVgxfW8yVQfoadIhyphenhyphen4p_PWKDcLdMAzRf_RA/s1600/allthebooks.jpg)

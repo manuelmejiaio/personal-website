@@ -2,8 +2,6 @@
 title: A Closer Look at Pair Programming
 pubDate: "2021-06-30T12:30:00.255Z"
 description: ""
-legacyPath: /2021/06/a-closer-look-at-pair-programming.html
-canonicalPath: /blog/2021/06/a-closer-look-at-pair-programming
 ---
 
 ![](https://lh6.googleusercontent.com/Bd02WeGwx1NY9jmipswavpA467ayU75KULcIamJPgY5qszRZJUtFrkd5H8zEcMc1dyvefbUDIAeu4qoRKEZ2PqYZLfxZjZ63Ff5VUJX_YWBP_1XoWuyCjvSadUZIZMP2m_yZLJwkr7A=s0)

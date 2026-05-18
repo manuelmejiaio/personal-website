@@ -2,8 +2,6 @@
 title: "The Micro Frontend Orchestrator: single-spa"
 pubDate: "2024-07-09T02:25:00Z"
 description: ""
-legacyPath: /2024/07/the-micro-frontend-orchestrator-single.html
-canonicalPath: /blog/2024/07/the-micro-frontend-orchestrator-single
 featured: true
 ---
 

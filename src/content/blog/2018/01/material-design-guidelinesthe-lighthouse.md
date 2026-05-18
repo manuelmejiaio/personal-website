@@ -2,8 +2,6 @@
 title: Material Design guidelines,The Lighthouse
 pubDate: "2018-01-08T14:06:00Z"
 description: ""
-legacyPath: /2018/01/material-design-guidelinesthe-lighthouse.html
-canonicalPath: /blog/2018/01/material-design-guidelinesthe-lighthouse
 ---
 
 [![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCH5G4pS-qcq57dfkUko7qet3rSvPuf7phnEQ-SPKtxN5Sg0KP68V442Im88t9CrQ_rAWvTjQbYZFgt43lmDF-EdadnGR8cUVnqpjKxdjPjlE_WNXe_eQdAoBXdTY-MW75_J6y8IxdIJA/s400/lighthouse-background-design_1257-187.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCH5G4pS-qcq57dfkUko7qet3rSvPuf7phnEQ-SPKtxN5Sg0KP68V442Im88t9CrQ_rAWvTjQbYZFgt43lmDF-EdadnGR8cUVnqpjKxdjPjlE_WNXe_eQdAoBXdTY-MW75_J6y8IxdIJA/s1600/lighthouse-background-design_1257-187.jpg)  

@@ -2,8 +2,6 @@
 title: GitHub Pages + Vue CLI 3
 pubDate: "2019-10-28T21:11:00.001Z"
 description: ""
-legacyPath: /2019/10/github-pages-vue-cli-3.html
-canonicalPath: /blog/2019/10/github-pages-vue-cli-3
 ---
 
 [![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKfQgBwVDrLS3dhEx7UjKdlNsGj95HPi2baSMK8CS3ryaMDgyy_zQn2OFdb6vh28aTg0OXY8LwZXWzQ07szqD3YCu59FYYNNeZVC04yc0PAtDL_e6Z8pkLbJZvLmJJGlX1qHgwdI5zggA/s640/manuel+mejia+jr+Vue+CLI+%252B+GitHub+Pages.png)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKfQgBwVDrLS3dhEx7UjKdlNsGj95HPi2baSMK8CS3ryaMDgyy_zQn2OFdb6vh28aTg0OXY8LwZXWzQ07szqD3YCu59FYYNNeZVC04yc0PAtDL_e6Z8pkLbJZvLmJJGlX1qHgwdI5zggA/s1600/manuel+mejia+jr+Vue+CLI+%252B+GitHub+Pages.png)

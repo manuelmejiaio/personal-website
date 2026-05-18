@@ -2,8 +2,6 @@
 title: Back to the game
 pubDate: "2017-06-20T17:28:00Z"
 description: ""
-legacyPath: /2017/06/about-me-and-why-im-bloggingagain.html
-canonicalPath: /blog/2017/06/about-me-and-why-im-bloggingagain
 ---
 
 [![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWpHTqfVteBNELO36viKgasjUUjeKvS3Vne48thWc0hZqXsQmJbs099uMjeefRcxLVmKnJOD399_cC5qv8xfJgXlZC7_4sAF7g4c6N_dNayQpv7iebm0M3wcHGMSJ2ma9XmBa68nc2zqg/s320/blogging-meme.png)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWpHTqfVteBNELO36viKgasjUUjeKvS3Vne48thWc0hZqXsQmJbs099uMjeefRcxLVmKnJOD399_cC5qv8xfJgXlZC7_4sAF7g4c6N_dNayQpv7iebm0M3wcHGMSJ2ma9XmBa68nc2zqg/s1600/blogging-meme.png)

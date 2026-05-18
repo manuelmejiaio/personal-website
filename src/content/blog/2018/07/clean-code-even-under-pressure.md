@@ -2,8 +2,6 @@
 title: Clean Code, even under pressure
 pubDate: "2018-07-09T15:35:00.003Z"
 description: ""
-legacyPath: /2018/07/clean-code-even-under-pressure.html
-canonicalPath: /blog/2018/07/clean-code-even-under-pressure
 ---
 
 [![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiF8OmsdlTJmEEV_HpzvGBfXsmMtziNl3rYsIYif0UfeZQsSaEEitjWQndrE31a_GhApdpSdnfVt677_gPwf_AaFy4wy7OCNcX2HozvfhwP8UTfY7QeNx0noPhwvxTJcSsjUL8MdEUSxrY/s320/giphy.gif)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiF8OmsdlTJmEEV_HpzvGBfXsmMtziNl3rYsIYif0UfeZQsSaEEitjWQndrE31a_GhApdpSdnfVt677_gPwf_AaFy4wy7OCNcX2HozvfhwP8UTfY7QeNx0noPhwvxTJcSsjUL8MdEUSxrY/s1600/giphy.gif)

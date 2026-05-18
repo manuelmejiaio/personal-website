@@ -2,8 +2,6 @@
 title: Logging from ASP.NET Core with Elmah.io
 pubDate: "2017-06-25T15:00:00Z"
 description: ""
-legacyPath: /2017/06/logging-from-aspnet-core-with-elmahio.html
-canonicalPath: /blog/2017/06/logging-from-aspnet-core-with-elmahio
 ---
 
 [![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgLOjSyQA8jDCvjC-L1MkQnH23NMeyXQYMogZWgbCCZkmpTZHEL53ibjYFYtTdmU6D65okKFVRMn95uPcE7Qr2SrwdzbL1lffYavU1EvbrlloO0MsDmoUnRX8gE6zUvg_Nqw8bQFPXPPyI/s320/ne+cote+%252B+elmahio.png)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgLOjSyQA8jDCvjC-L1MkQnH23NMeyXQYMogZWgbCCZkmpTZHEL53ibjYFYtTdmU6D65okKFVRMn95uPcE7Qr2SrwdzbL1lffYavU1EvbrlloO0MsDmoUnRX8gE6zUvg_Nqw8bQFPXPPyI/s1600/ne+cote+%252B+elmahio.png)

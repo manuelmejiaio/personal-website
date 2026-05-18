@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content'
+import { blogPostPath } from '../lib/blog'
 
 const posts = (await getCollection('blog'))
   .filter((post) => post.data.featured)
@@ -12,13 +13,12 @@ const dateFormat: Intl.DateTimeFormatOptions = {
 }
 ---
 
-<section class="home-posts" id="blog">
-  <h2 class="home-posts__title">Posts</h2>
+<section class="home-posts" id="featured">
   <ul class="home-posts__list">
     {
       posts.map((post) => (
         <li>
-          <a href={post.data.canonicalPath}>
+          <a href={blogPostPath(post.slug)}>
             <span class="home-posts__post-title">{post.data.title}</span>
             <time datetime={post.data.pubDate.toISOString()}>
               {post.data.pubDate.toLocaleDateString('en-US', dateFormat)}

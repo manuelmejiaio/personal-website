@@ -2,8 +2,6 @@
 title: Key people to follow in the Vue world
 pubDate: "2020-01-22T18:40:00Z"
 description: ""
-legacyPath: /2020/01/key-people-to-follow-in-vue-world.html
-canonicalPath: /blog/2020/01/key-people-to-follow-in-vue-world
 ---
 
 [![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgipNN5nqBMm9kwIheh7CDA5nGHcaVlxTaCIfiLNbr0_1pvxd4DRhJlBTIrufGkthmyax2We14ViGxlpC0NgYsddOmrxN_Q5Fi-9QAdblfDwZlMP3-fE3Cc76wMhWfLPt82XkX63RyPvOI/s320/vue+key+people.png)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgipNN5nqBMm9kwIheh7CDA5nGHcaVlxTaCIfiLNbr0_1pvxd4DRhJlBTIrufGkthmyax2We14ViGxlpC0NgYsddOmrxN_Q5Fi-9QAdblfDwZlMP3-fE3Cc76wMhWfLPt82XkX63RyPvOI/s1600/vue+key+people.png)

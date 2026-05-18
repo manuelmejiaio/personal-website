@@ -2,8 +2,6 @@
 title: VueConf Toronto 2019  - My Experience
 pubDate: "2019-11-30T18:16:00Z"
 description: ""
-legacyPath: /2019/11/vueconf-toronto-2019-my-experience.html
-canonicalPath: /blog/2019/11/vueconf-toronto-2019-my-experience
 ---
 
 [![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizd2gUM1eBMRjgCQ2ZZoIRtMsostGBASooAtNlEyJ4cRtJzq_iENiJRJHsnv1RQn_dmQsaFpD5cDjzwsUUu4Zp8eyj_TeMqdVQU4jzn4sb9188ZhrTHcJIoBrT5nauN_sS8by3-vUqVf0/s640/manuel+mejia+jr+-++VueConfTO+2019++%25284%2529.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizd2gUM1eBMRjgCQ2ZZoIRtMsostGBASooAtNlEyJ4cRtJzq_iENiJRJHsnv1RQn_dmQsaFpD5cDjzwsUUu4Zp8eyj_TeMqdVQU4jzn4sb9188ZhrTHcJIoBrT5nauN_sS8by3-vUqVf0/s1600/manuel+mejia+jr+-++VueConfTO+2019++%25284%2529.jpg)

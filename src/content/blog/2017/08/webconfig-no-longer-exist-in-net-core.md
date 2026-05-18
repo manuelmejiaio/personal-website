@@ -2,8 +2,6 @@
 title: Web.config no longer exists in .NET Core
 pubDate: "2017-08-01T19:35:00.004Z"
 description: ""
-legacyPath: /2017/08/webconfig-no-longer-exist-in-net-core.html
-canonicalPath: /blog/2017/08/webconfig-no-longer-exist-in-net-core
 ---
 
 [](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOgFmypacGE2V1i84JnUyJJsRh_sgYvgERwLut6Q1OraO0FM9CnuPHOv5GtMHcukCfXIUVsNJIqjNa4BIVA_Vjl9XmMnAzx5AIzi7DXVYRstBtaC-MaQPW7Jiqwrofjuzn1cUtfByCVT0/s1600/63231199.jpg)

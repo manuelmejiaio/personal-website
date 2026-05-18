@@ -2,8 +2,6 @@
 title: Let's talk about Web Accessibility
 pubDate: "2020-08-02T17:26:00.008Z"
 description: ""
-legacyPath: /2020/08/lets-talk-about-web-accessibility.html
-canonicalPath: /blog/2020/08/lets-talk-about-web-accessibility
 featured: true
 ---
 

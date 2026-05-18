@@ -22,7 +22,6 @@ const FEED_PATH = join(
 )
 /** Markdown posts consumed by Astro */
 const OUT_ROOT = join(REPO_ROOT, 'src/content/blog')
-const BLOG_PREFIX = '/blog'
 
 function yamlString(value) {
   if (value == null || value === '') return '""'
@@ -42,7 +41,7 @@ function parseLegacyPath(filename) {
   if (!/^\d{4}$/.test(year) || !/^\d{2}$/.test(month)) return null
   const slug = slugParts.join('/')
   if (!slug) return null
-  return { year, month, slug, legacyPath: raw }
+  return { year, month, slug }
 }
 
 function main() {
@@ -116,7 +115,7 @@ function main() {
     try {
       bodyMd = turndown.turndown(html || '').trim()
     } catch (e) {
-      console.warn('Turndown failed for:', parsed.legacyPath, e.message)
+      console.warn('Turndown failed for:', filename, e.message)
       bodyMd = ''
     }
 
@@ -124,13 +123,10 @@ function main() {
     const absMd = join(OUT_ROOT, relMd)
     mkdirSync(dirname(absMd), { recursive: true })
 
-    const canonicalPath = `${BLOG_PREFIX}/${parsed.year}/${parsed.month}/${parsed.slug}`
     const frontmatter = `---
 title: ${yamlString(title)}
 pubDate: ${yamlString(published)}
 description: ${yamlString(metaDesc || '')}
-legacyPath: ${yamlString(parsed.legacyPath)}
-canonicalPath: ${yamlString(canonicalPath)}
 ---
 
 `
@@ -140,9 +136,6 @@ canonicalPath: ${yamlString(canonicalPath)}
   }
 
   console.log('\nDone. Posts written:', written, 'entries skipped:', skipped)
-  console.log(
-    'Note: legacy *.html stubs are not written here; they shadow post URLs on GitHub Pages. Use edge redirects for old Blogger .html links if needed.'
-  )
 }
 
 main()

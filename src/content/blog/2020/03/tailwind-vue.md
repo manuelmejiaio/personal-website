@@ -2,8 +2,6 @@
 title: Tailwind + Vue
 pubDate: "2020-03-30T00:05:00.001Z"
 description: ""
-legacyPath: /2020/03/tailwind-vue.html
-canonicalPath: /blog/2020/03/tailwind-vue
 ---
 
 [![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEht4lHWgXMrPvVdIMxwEKkXWcsOEY91GGAj00XVLm1NzrvdNwl7ZMov_2on5fy8b6Tce8KqP41MC7O8KzP9CXpzay6B6j5ycmSaBCppXFs5iT15mA_MWPAtgeFZhqaBy74Zw3-cvjTwLLo/s320/manuelmejiajr.com+vue+%252B+tailwind.png)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEht4lHWgXMrPvVdIMxwEKkXWcsOEY91GGAj00XVLm1NzrvdNwl7ZMov_2on5fy8b6Tce8KqP41MC7O8KzP9CXpzay6B6j5ycmSaBCppXFs5iT15mA_MWPAtgeFZhqaBy74Zw3-cvjTwLLo/s1600/manuelmejiajr.com+vue+%252B+tailwind.png)
