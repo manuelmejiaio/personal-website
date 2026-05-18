@@ -17,20 +17,11 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Install root dependencies
+      - name: Install dependencies
         run: yarn install
 
-      - name: Install blog dependencies
-        run: cd blog && yarn install
-
-      - name: Update Browserslist database
-        run: npx browserslist@latest --update-db
-
-      - name: Build project
+      - name: Build site
         run: yarn build
-
-      - name: Add CNAME for custom domain
-        run: echo 'manuelmejia.io' > docs/CNAME  # Adds the CNAME file in the /docs folder
 
       - name: Commit and push changes
         run: |

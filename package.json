@@ -1,34 +1,18 @@
 {
   "name": "manuel-mejia",
-  "version": "0.0.0",
+  "type": "module",
+  "version": "0.0.1",
   "private": true,
   "scripts": {
-    "dev": "cross-env NODE_OPTIONS=--openssl-legacy-provider vue-cli-service serve --open",
-    "build": "cross-env NODE_OPTIONS=--openssl-legacy-provider vue-cli-service build --dest docs && cd blog && yarn build && cd .. && node scripts/write-docs-cname.mjs",
-    "lint": "vue-cli-service lint",
-    "deploy": "bash deploy.sh"
+    "dev": "astro dev",
+    "build": "astro build && node scripts/write-docs-cname.mjs",
+    "preview": "astro preview"
   },
   "dependencies": {
-    "core-js": "^3.6.4",
-    "tailwindcss": "^1.2.0",
-    "vue": "^2.6.11",
-    "vue-gtag": "^1.6.2",
-    "vue2-smooth-scroll": "^1.2.0"
+    "@astrojs/rss": "^4.0.11",
+    "astro": "^4.16.18"
   },
   "devDependencies": {
-    "@fullhuman/postcss-purgecss": "^2.1.0",
-    "@vue/cli-plugin-babel": "~4.2.0",
-    "@vue/cli-plugin-eslint": "~4.2.0",
-    "@vue/cli-service": "~4.2.0",
-    "@vue/eslint-config-prettier": "^6.0.0",
-    "babel-eslint": "^10.0.3",
-    "cross-env": "^7.0.3",
-    "eslint": "^6.7.2",
-    "eslint-plugin-prettier": "^3.1.1",
-    "eslint-plugin-vue": "^6.1.2",
-    "prerender-spa-plugin": "^3.4.0",
-    "prettier": "^1.19.1",
-    "vue-svg-loader": "^0.16.0",
-    "vue-template-compiler": "^2.6.11"
+    "typescript": "^5.7.2"
   }
 }

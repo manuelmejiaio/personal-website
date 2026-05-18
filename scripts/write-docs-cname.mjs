@@ -6,5 +6,5 @@ const scriptDir = dirname(fileURLToPath(new URL(import.meta.url)))
 const root = join(scriptDir, '..')
 writeFileSync(join(root, 'docs', 'CNAME'), 'manuelmejia.io\n')
 // GitHub Pages runs Jekyll on /docs by default and skips folders named _*,
-// which would hide Astro's docs/blog/_astro/*.css. Empty file disables Jekyll.
+// which would hide Astro's docs/_astro/*.css. Empty file disables Jekyll.
 writeFileSync(join(root, 'docs', '.nojekyll'), '')

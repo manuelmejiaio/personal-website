@@ -15,14 +15,14 @@ function walk(dir, fn) {
   }
 }
 
-walk(path.join(root, 'blog/src/content/blog'), (p) => {
+walk(path.join(root, 'src/content/blog'), (p) => {
   if (!p.endsWith('.md')) return
   let t = fs.readFileSync(p, 'utf8')
   const n = t.replace(/^(canonicalPath:\s+.+)\/$/m, '$1')
   if (n !== t) fs.writeFileSync(p, n)
 })
 
-walk(path.join(root, 'blog/public'), (p) => {
+walk(path.join(root, 'public'), (p) => {
   if (!p.endsWith('.html')) return
   let t = fs.readFileSync(p, 'utf8')
   let n = t

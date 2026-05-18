@@ -2,7 +2,7 @@
  * Step 3: Blogger Takeout → Markdown
  *
  * Reads: Takeout/Blogger/Blogs/Manuel_s Blog/feed.atom (relative to repo root)
- * Writes: blog/src/content/blog/... (canonical /blog/YYYY/MM/slug/)
+ * Writes: src/content/blog/... (canonical /blog/YYYY/MM/slug/)
  *
  * Run from this folder: yarn install && yarn migrate
  */
@@ -20,8 +20,8 @@ const FEED_PATH = join(
   REPO_ROOT,
   'Takeout/Blogger/Blogs/Manuel_s Blog/feed.atom'
 )
-/** Markdown posts consumed by Astro (see blog/) */
-const OUT_ROOT = join(REPO_ROOT, 'blog/src/content/blog')
+/** Markdown posts consumed by Astro */
+const OUT_ROOT = join(REPO_ROOT, 'src/content/blog')
 const BLOG_PREFIX = '/blog'
 
 function yamlString(value) {

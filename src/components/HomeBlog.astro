@@ -1,0 +1,32 @@
+---
+import { getCollection } from 'astro:content'
+
+const posts = (await getCollection('blog'))
+  .filter((post) => post.data.featured)
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
+
+const dateFormat: Intl.DateTimeFormatOptions = {
+  year: 'numeric',
+  month: 'short',
+  day: 'numeric',
+}
+---
+
+<section class="home-posts" id="blog">
+  <h2 class="home-posts__title">Posts</h2>
+  <ul class="home-posts__list">
+    {
+      posts.map((post) => (
+        <li>
+          <a href={post.data.canonicalPath}>
+            <span class="home-posts__post-title">{post.data.title}</span>
+            <time datetime={post.data.pubDate.toISOString()}>
+              {post.data.pubDate.toLocaleDateString('en-US', dateFormat)}
+            </time>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+  <a class="home-posts__more" href="/blog">All posts →</a>
+</section>

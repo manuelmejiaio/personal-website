@@ -1,0 +1,64 @@
+---
+import SiteNav from '../components/SiteNav.astro'
+import SiteFooter from '../components/SiteFooter.astro'
+import siteCss from '../styles/global.css?url'
+
+interface Props {
+  title: string
+  description?: string
+  /** Path from site root (e.g. `/blog/2020/08/slug`); omit if no canonical */
+  canonicalPath?: string
+  /** Classes on `<main>` */
+  mainClass?: string
+  /** Extra classes on `<body>` (e.g. theme for post pages) */
+  bodyClass?: string
+}
+
+const { title, description, canonicalPath, mainClass = 'page-main', bodyClass } = Astro.props
+
+const canonicalHref =
+  canonicalPath != null && canonicalPath !== ''
+    ? new URL(canonicalPath, Astro.site).href
+    : null
+---
+
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <script is:inline>
+      ;(function () {
+        var stored = localStorage.getItem('theme')
+        var theme = stored === 'light' || stored === 'dark' ? stored : 'dark'
+        document.documentElement.setAttribute('data-theme', theme)
+      })()
+    </script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    {description ? <meta name="description" content={description} /> : null}
+    {canonicalHref ? <link rel="canonical" href={canonicalHref} /> : null}
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href={siteCss} />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-119694085-1"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || []
+      function gtag() {
+        dataLayer.push(arguments)
+      }
+      gtag('js', new Date())
+      gtag('config', 'UA-119694085-1')
+    </script>
+  </head>
+  <body class:list={[bodyClass]}>
+    <SiteNav />
+    <main class={mainClass}>
+      <slot />
+    </main>
+    <SiteFooter />
+  </body>
+</html>

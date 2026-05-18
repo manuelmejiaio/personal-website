@@ -1,26 +1,43 @@
-# Manuel Mejia test
+# Manuel Mejia
 
-### Feel free to copy this project for any personal purpose, but don't forget to say thanks. 🙂
+Personal site and blog — [manuelmejia.io](https://manuelmejia.io)
+
+Built with [Astro](https://astro.build/).
 
 ## Project setup
-```
+
+```bash
 yarn install
 ```
 
-### Compiles and hot-reloads for development
-```
+## Development
+
+```bash
 yarn dev
 ```
 
-### Lints, compiles, minifies, commits and deploys for production (We have a workflow!)
-```
-yarn deploy
+Opens the site at [http://localhost:4321](http://localhost:4321).
+
+## Production build
+
+```bash
+yarn build
 ```
 
-### Lints and fixes files
-```
-yarn lint
+Outputs static files to `docs/` for GitHub Pages (includes `CNAME` and `.nojekyll`).
+
+## Preview production build
+
+```bash
+yarn preview
 ```
 
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+## Deploy
+
+Push to `master` — GitHub Actions builds and deploys to GitHub Pages.
+
+For manual deploy:
+
+```bash
+bash deploy.sh
+```

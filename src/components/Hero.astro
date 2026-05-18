@@ -1,0 +1,33 @@
+---
+const profiles = [
+  { name: 'Manuel Mejia - LinkedIn', icon: '/icons/linkedin.svg', link: 'https://www.linkedin.com/in/manuelmejiaio/' },
+  { name: 'Manuel Mejia - Twitter', icon: '/icons/twitter.svg', link: 'https://twitter.com/manuelmejiaio' },
+  { name: 'Manuel Mejia - GitHub', icon: '/icons/github.svg', link: 'https://github.com/manuelmejiaio' },
+  { name: 'Email Manuel Mejia', icon: '/icons/mail.svg', link: 'mailto:me@manuelmejia.io' },
+]
+---
+
+<section class="hero hero--minimal" id="about">
+  <img class="hero__photo" src="/images/photo.jpg" alt="Manuel Mejia" width="96" height="96" />
+  <h1 class="hero__title">Manuel Mejia</h1>
+  <p class="hero__bio">
+    Software Engineer and Tech Lead at
+    <a class="hero__link" href="https://www.buildinglink.com/" target="_blank" rel="noopener">BuildingLink</a>.
+    I build web products with high standards and share what I learn on this blog.
+  </p>
+  <div class="hero__social">
+    {
+      profiles.map((profile) => (
+        <a
+          class="hero__social-link"
+          href={profile.link}
+          target={profile.link.startsWith('mailto:') ? undefined : '_blank'}
+          rel={profile.link.startsWith('mailto:') ? undefined : 'noopener'}
+          aria-label={profile.name}
+        >
+          <img src={profile.icon} alt="" width="32" height="32" />
+        </a>
+      ))
+    }
+  </div>
+</section>

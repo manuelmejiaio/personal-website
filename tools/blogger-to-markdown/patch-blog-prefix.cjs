@@ -16,14 +16,14 @@ function walk(dir, fn) {
 
 const root = path.join(__dirname, '../..')
 
-walk(path.join(root, 'blog/src/content/blog'), (p) => {
+walk(path.join(root, 'src/content/blog'), (p) => {
   if (!p.endsWith('.md')) return
   let t = fs.readFileSync(p, 'utf8')
   const n = t.replace(/^canonicalPath: \//m, 'canonicalPath: /blog/')
   if (n !== t) fs.writeFileSync(p, n)
 })
 
-walk(path.join(root, 'blog/public'), (p) => {
+walk(path.join(root, 'public'), (p) => {
   if (!p.endsWith('.html')) return
   let t = fs.readFileSync(p, 'utf8')
   let n = t.replace(/https:\/\/blog\.manuelmejia\.io\//g, 'https://manuelmejia.io/blog/')

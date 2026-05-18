@@ -1,0 +1,46 @@
+---
+---
+<button
+  type="button"
+  class="theme-toggle"
+  id="theme-toggle"
+  aria-label="Switch to light theme"
+  title="Switch to light theme"
+>
+  <span class="theme-toggle__icon theme-toggle__icon--sun" aria-hidden="true">☀</span>
+  <span class="theme-toggle__icon theme-toggle__icon--moon" aria-hidden="true">☾</span>
+</button>
+
+<script is:inline>
+  ;(function () {
+    const STORAGE_KEY = 'theme'
+    const root = document.documentElement
+    const toggle = document.getElementById('theme-toggle')
+
+    function getPreferredTheme() {
+      const stored = localStorage.getItem(STORAGE_KEY)
+      return stored === 'light' || stored === 'dark' ? stored : 'dark'
+    }
+
+    function applyTheme(theme) {
+      root.setAttribute('data-theme', theme)
+      if (toggle) {
+        const isDark = theme === 'dark'
+        toggle.setAttribute('aria-label', isDark ? 'Switch to light theme' : 'Switch to dark theme')
+        toggle.setAttribute('title', isDark ? 'Switch to light theme' : 'Switch to dark theme')
+      }
+    }
+
+    function setTheme(theme) {
+      localStorage.setItem(STORAGE_KEY, theme)
+      applyTheme(theme)
+    }
+
+    applyTheme(getPreferredTheme())
+
+    toggle?.addEventListener('click', () => {
+      const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'
+      setTheme(next)
+    })
+  })()
+</script>
