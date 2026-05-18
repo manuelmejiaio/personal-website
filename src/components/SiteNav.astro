@@ -1,18 +1,81 @@
 ---
 import ThemeToggle from './ThemeToggle.astro'
 
+const onHome = Astro.url.pathname === '/'
 const onBlog = Astro.url.pathname === '/blog' || Astro.url.pathname.startsWith('/blog/')
 ---
 <nav class="site-nav" aria-label="Main">
   <div class="site-nav__inner">
-    <a class="site-nav__brand" href="/">Manuel Mejia</a>
-    <div class="site-nav__actions">
+    <div class="site-nav__menu" id="site-nav-menu">
       <ul class="site-nav__list">
+        <li>
+          <a href="/" {...(onHome ? { 'aria-current': 'page' } : {})}>Home</a>
+        </li>
         <li>
           <a href="/blog" {...(onBlog ? { 'aria-current': 'page' } : {})}>Blog</a>
         </li>
       </ul>
-      <ThemeToggle />
     </div>
+
+    <ThemeToggle />
+
+    <button
+      type="button"
+      class="site-nav__toggle"
+      aria-expanded="false"
+      aria-controls="site-nav-menu"
+      aria-label="Open menu"
+    >
+      <span class="site-nav__toggle-label">Menu</span>
+      <span class="site-nav__toggle-icon" aria-hidden="true"></span>
+    </button>
   </div>
 </nav>
+
+<script>
+  ;(function () {
+    const nav = document.querySelector('.site-nav')
+    const toggle = document.querySelector('.site-nav__toggle')
+    const menu = document.getElementById('site-nav-menu')
+    const desktopQuery = window.matchMedia('(min-width: 640px)')
+
+    if (!nav || !toggle || !menu) return
+
+    function isDesktop() {
+      return desktopQuery.matches
+    }
+
+    function setOpen(open) {
+      nav.classList.toggle('site-nav--open', open)
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false')
+      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu')
+    }
+
+    function closeMenu() {
+      if (!isDesktop()) setOpen(false)
+    }
+
+    toggle.addEventListener('click', () => {
+      if (isDesktop()) return
+      setOpen(!nav.classList.contains('site-nav--open'))
+    })
+
+    menu.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', closeMenu)
+    })
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') closeMenu()
+    })
+
+    document.addEventListener('click', (event) => {
+      if (isDesktop() || !nav.classList.contains('site-nav--open')) return
+      const target = event.target
+      if (target instanceof Node && !nav.contains(target)) closeMenu()
+    })
+
+    desktopQuery.addEventListener('change', () => {
+      if (isDesktop()) setOpen(false)
+    })
+  })()
+</script>
