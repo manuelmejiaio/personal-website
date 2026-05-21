@@ -4,7 +4,9 @@ pubDate: "2021-06-30T12:30:00.255Z"
 description: ""
 ---
 
-![](https://lh6.googleusercontent.com/Bd02WeGwx1NY9jmipswavpA467ayU75KULcIamJPgY5qszRZJUtFrkd5H8zEcMc1dyvefbUDIAeu4qoRKEZ2PqYZLfxZjZ63Ff5VUJX_YWBP_1XoWuyCjvSadUZIZMP2m_yZLJwkr7A=s0)
+<figure class="post-figure">
+  <img src="https://lh6.googleusercontent.com/Bd02WeGwx1NY9jmipswavpA467ayU75KULcIamJPgY5qszRZJUtFrkd5H8zEcMc1dyvefbUDIAeu4qoRKEZ2PqYZLfxZjZ63Ff5VUJX_YWBP_1XoWuyCjvSadUZIZMP2m_yZLJwkr7A=s0" alt="" loading="eager" decoding="async" />
+</figure>
 
   
 
@@ -12,8 +14,7 @@ Last June 11th, I had the opportunity to participate as a speaker in the [**Vue.
 
 Here I bring you a summary, we will be covering:  
 
-*   **What is Pair Programming?  
-    **
+*   **What is Pair Programming?**
 *   **Benefits of Pair Programming**
 *   **Pair Programming styles**
 *   **Implementing Pair Programming (tips and tricks)**
@@ -68,7 +69,9 @@ Also, Pair Programming is a fundamental part of Extreme Programming which is an 
 
 ## **What are the benefits of Pair Programming?**
 
-![](https://lh5.googleusercontent.com/0jZ5Zb0XWF_GsYWCTSb1e2MjXObJDSfJFIe8eyPP2_pyP5vUeSjE2YlpxmtQqGODR0DrYwo8M9SMO2hwxZf7hA10By8tCiGS173VS07FyhPrvrj10S0ZR_KQ3MslfEjUxVci6gEC-kE=w320-h180)
+<figure class="post-figure">
+  <img src="https://lh5.googleusercontent.com/0jZ5Zb0XWF_GsYWCTSb1e2MjXObJDSfJFIe8eyPP2_pyP5vUeSjE2YlpxmtQqGODR0DrYwo8M9SMO2hwxZf7hA10By8tCiGS173VS07FyhPrvrj10S0ZR_KQ3MslfEjUxVci6gEC-kE=w320-h180" alt="" width="320" height="180" loading="lazy" decoding="async" />
+</figure>
 
 #### **Shared knowledge**
 
@@ -120,14 +123,11 @@ I know that some people think that also developers outside of the pair programmi
 
 We are told that developers are shy, antisocial and that we like to work in isolation, this is a mistaken stereotype. We are humans, and humans are social creatures, that's a necessity, not a luxury. So one of the biggest benefits of pair programming is we receive more human interaction more frequently. We get to know each other better and that improves the relations between the developers, we feel more confident about expressing any concerns, so any blocker is removed faster and the productivity skyrocket.
 
-##   
-**Pair Programming Styles**
+## **Pair Programming Styles**
 
-**
-
-![](https://lh4.googleusercontent.com/W3DfuN_fSJSBVY4Tum4fJsoJEWV0YbQEn3BqTpJF_GRR3MUFh4j8MbzuKoJt0ZQ_ygoKbRUPnGctRqtt56DB37EXjR6RhjAv0UmkWoL5oJdvH9HinVwziucsLWJi-hdvw_UDlujoSPY=w320-h180)
-
-**
+<figure class="post-figure">
+  <img src="https://lh4.googleusercontent.com/W3DfuN_fSJSBVY4Tum4fJsoJEWV0YbQEn3BqTpJF_GRR3MUFh4j8MbzuKoJt0ZQ_ygoKbRUPnGctRqtt56DB37EXjR6RhjAv0UmkWoL5oJdvH9HinVwziucsLWJi-hdvw_UDlujoSPY=w320-h180" alt="" width="320" height="180" loading="lazy" decoding="async" />
+</figure>
 
 #### **Driver and Navigator**
 
@@ -176,7 +176,9 @@ Usually, you would like to use mob programming to tackle complex tasks that may 
 
 ## **Implementing Pair Programming (tips and tricks)**
 
-![](https://lh3.googleusercontent.com/HccJltpM22l2EWPXvGVyP7JkZpcG3UaHJyIOiEPZdMRVsGQZwLHGVCtTnAg_RwLuUboHmSGxJi-Y7iWvNGDshaWp7BK2kd20lGH_CB7oZhyXsC1LKwghGF_dlC7lLQHBsT8GhqgxZUA=w320-h212)
+<figure class="post-figure">
+  <img src="https://lh3.googleusercontent.com/HccJltpM22l2EWPXvGVyP7JkZpcG3UaHJyIOiEPZdMRVsGQZwLHGVCtTnAg_RwLuUboHmSGxJi-Y7iWvNGDshaWp7BK2kd20lGH_CB7oZhyXsC1LKwghGF_dlC7lLQHBsT8GhqgxZUA=w320-h212" alt="" width="320" height="212" loading="lazy" decoding="async" />
+</figure>
 
 #### **How to start?**
 

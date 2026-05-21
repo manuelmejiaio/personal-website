@@ -4,7 +4,11 @@ pubDate: "2020-01-22T18:40:00Z"
 description: ""
 ---
 
-[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgipNN5nqBMm9kwIheh7CDA5nGHcaVlxTaCIfiLNbr0_1pvxd4DRhJlBTIrufGkthmyax2We14ViGxlpC0NgYsddOmrxN_Q5Fi-9QAdblfDwZlMP3-fE3Cc76wMhWfLPt82XkX63RyPvOI/s320/vue+key+people.png)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgipNN5nqBMm9kwIheh7CDA5nGHcaVlxTaCIfiLNbr0_1pvxd4DRhJlBTIrufGkthmyax2We14ViGxlpC0NgYsddOmrxN_Q5Fi-9QAdblfDwZlMP3-fE3Cc76wMhWfLPt82XkX63RyPvOI/s1600/vue+key+people.png)
+<figure class="post-figure">
+  <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgipNN5nqBMm9kwIheh7CDA5nGHcaVlxTaCIfiLNbr0_1pvxd4DRhJlBTIrufGkthmyax2We14ViGxlpC0NgYsddOmrxN_Q5Fi-9QAdblfDwZlMP3-fE3Cc76wMhWfLPt82XkX63RyPvOI/s1600/vue+key+people.png" target="_blank" rel="noopener noreferrer">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgipNN5nqBMm9kwIheh7CDA5nGHcaVlxTaCIfiLNbr0_1pvxd4DRhJlBTIrufGkthmyax2We14ViGxlpC0NgYsddOmrxN_Q5Fi-9QAdblfDwZlMP3-fE3Cc76wMhWfLPt82XkX63RyPvOI/s320/vue+key+people.png" alt="Key people in the Vue.js community" width="320" height="320" loading="eager" decoding="async" />
+  </a>
+</figure>
 
   
 For me, one of the small hacks to keep me posted with the tech/tools that I love is to follow the contributors or creators on Twitter. I like to read about what they're thinking, what they're working on and what are the next improvements for the tools. I even like to see their favorite memes 😆. So I encourage you to start this 2020 with the right foot following some brilliant people that are contributing to the Vue.js ecosystem in different ways:  

@@ -52,3 +52,12 @@ It could also happen to you; you start learning something but you really don't 
 **In this new year, let your fears out and start getting comfortable with being uncomfortable**.  
   
 To conclude, I will let you this amazing Will Smith's video talking about fear, enjoy.
+
+<div class="post-video-embeds">
+  <figure class="post-video-embed">
+    <div class="post-video-embed__frame">
+      <iframe src="https://www.youtube-nocookie.com/embed/bFIB05LGtMs" title="What Skydiving Taught Me About Fear | STORYTIME" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+    <figcaption>What Skydiving Taught Me About Fear — Will Smith</figcaption>
+  </figure>
+</div>

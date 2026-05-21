@@ -5,7 +5,11 @@ description: ""
 featured: true
 ---
 
-[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnYfTM-JZ7IJ12ah3WLgT7bCkrFGbiHEvUNOM_v8XByvD2qCCdn4tnTiEM_D9nsTFYyi1k1_IFJ5PvroXBXYL2aPXusJh8sLhpkbRy0yvaUrFt2mNiESqH1khmPAyu-s1kjQOHkwq4bYk/w400-h267/manuelmejiajr.com+accessibility.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnYfTM-JZ7IJ12ah3WLgT7bCkrFGbiHEvUNOM_v8XByvD2qCCdn4tnTiEM_D9nsTFYyi1k1_IFJ5PvroXBXYL2aPXusJh8sLhpkbRy0yvaUrFt2mNiESqH1khmPAyu-s1kjQOHkwq4bYk/s1350/manuelmejiajr.com+accessibility.jpg)
+<figure class="post-figure">
+  <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnYfTM-JZ7IJ12ah3WLgT7bCkrFGbiHEvUNOM_v8XByvD2qCCdn4tnTiEM_D9nsTFYyi1k1_IFJ5PvroXBXYL2aPXusJh8sLhpkbRy0yvaUrFt2mNiESqH1khmPAyu-s1kjQOHkwq4bYk/s1350/manuelmejiajr.com+accessibility.jpg" target="_blank" rel="noopener noreferrer">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnYfTM-JZ7IJ12ah3WLgT7bCkrFGbiHEvUNOM_v8XByvD2qCCdn4tnTiEM_D9nsTFYyi1k1_IFJ5PvroXBXYL2aPXusJh8sLhpkbRy0yvaUrFt2mNiESqH1khmPAyu-s1kjQOHkwq4bYk/w400-h267/manuelmejiajr.com+accessibility.jpg" alt="Web accessibility illustration" width="400" height="267" loading="eager" decoding="async" />
+  </a>
+</figure>
 
   
 
@@ -25,9 +29,12 @@ The first time I heard about this concept, I was surprised by the number of peop
 
   
 
-[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgon-b0hi-WhnaKWYXdDjN85yMrgIfdFTFbQ3STBwGFtb2WFPlqRFWX8TJzcXkh44VG-aIR0P6QCPo40zxGJR-SuYchdKUcI9FIYmvVOUDXKJ_lsJnqFRewDNWopSvsqf8-AbjMoZ0lZ7I/s640/Capture.PNG)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgon-b0hi-WhnaKWYXdDjN85yMrgIfdFTFbQ3STBwGFtb2WFPlqRFWX8TJzcXkh44VG-aIR0P6QCPo40zxGJR-SuYchdKUcI9FIYmvVOUDXKJ_lsJnqFRewDNWopSvsqf8-AbjMoZ0lZ7I/s838/Capture.PNG)
-
-[Image from Vue Conf - Maria Lamardo's presentation](https://www.youtube.com/watch?v=mHubDB6DIfE&t=89s)
+<figure class="post-figure">
+  <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgon-b0hi-WhnaKWYXdDjN85yMrgIfdFTFbQ3STBwGFtb2WFPlqRFWX8TJzcXkh44VG-aIR0P6QCPo40zxGJR-SuYchdKUcI9FIYmvVOUDXKJ_lsJnqFRewDNWopSvsqf8-AbjMoZ0lZ7I/s838/Capture.PNG" target="_blank" rel="noopener noreferrer">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgon-b0hi-WhnaKWYXdDjN85yMrgIfdFTFbQ3STBwGFtb2WFPlqRFWX8TJzcXkh44VG-aIR0P6QCPo40zxGJR-SuYchdKUcI9FIYmvVOUDXKJ_lsJnqFRewDNWopSvsqf8-AbjMoZ0lZ7I/s640/Capture.PNG" alt="Chart showing percentage of adults with disabilities in the United States" width="640" height="360" loading="lazy" decoding="async" />
+  </a>
+  <figcaption><a href="https://www.youtube.com/watch?v=mHubDB6DIfE&t=89s" target="_blank" rel="noopener noreferrer">Image from Vue Conf – Maria Lamardo's presentation</a></figcaption>
+</figure>
 
   
 
@@ -44,10 +51,13 @@ Now, let's work on how to assess and improve Web Accessibility. There are multip
 1.  On your web app press **F12**
 2.  Go to the **Lighthouse** tab
 3.  Make sure **Accebility** is selected
-4.  Press **Generate report  
-    **
+4.  Press **Generate report**
 
-[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnVRemApdi9ZUV-ZuLyS9j7QaGsN-zZ9-MkGaYgAJ8JEAlU5q8IqAyJ474xVMz2W-VWW9jLeijCh53AzRkrdd5zn-BZfWKoRrgRXwodzx9lBR1O7hi2He3cwchlbniZ0IUTaTnATId-pY/s640/test.gif)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnVRemApdi9ZUV-ZuLyS9j7QaGsN-zZ9-MkGaYgAJ8JEAlU5q8IqAyJ474xVMz2W-VWW9jLeijCh53AzRkrdd5zn-BZfWKoRrgRXwodzx9lBR1O7hi2He3cwchlbniZ0IUTaTnATId-pY/s1909/test.gif)
+<figure class="post-figure">
+  <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnVRemApdi9ZUV-ZuLyS9j7QaGsN-zZ9-MkGaYgAJ8JEAlU5q8IqAyJ474xVMz2W-VWW9jLeijCh53AzRkrdd5zn-BZfWKoRrgRXwodzx9lBR1O7hi2He3cwchlbniZ0IUTaTnATId-pY/s1909/test.gif" target="_blank" rel="noopener noreferrer">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnVRemApdi9ZUV-ZuLyS9j7QaGsN-zZ9-MkGaYgAJ8JEAlU5q8IqAyJ474xVMz2W-VWW9jLeijCh53AzRkrdd5zn-BZfWKoRrgRXwodzx9lBR1O7hi2He3cwchlbniZ0IUTaTnATId-pY/s640/test.gif" alt="Chrome DevTools Lighthouse accessibility report demo" width="640" height="360" loading="lazy" decoding="async" />
+  </a>
+</figure>
 
   
 

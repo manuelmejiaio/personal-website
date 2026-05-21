@@ -4,7 +4,11 @@ pubDate: "2017-07-11T18:11:00.001Z"
 description: ""
 ---
 
-[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgl9AUfRPy3RstWf5Jb60AkA1bwIwjnxHsFiYCT0ru8y9-05UWwrhSDfqiMwcwj4t-lrEQmUYCoYuHnH8rqe9slKfo51yK9H0w4VKZIzbZLZVgxfW8yVQfoadIhyphenhyphen4p_PWKDcLdMAzRf_RA/s320/allthebooks.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgl9AUfRPy3RstWf5Jb60AkA1bwIwjnxHsFiYCT0ru8y9-05UWwrhSDfqiMwcwj4t-lrEQmUYCoYuHnH8rqe9slKfo51yK9H0w4VKZIzbZLZVgxfW8yVQfoadIhyphenhyphen4p_PWKDcLdMAzRf_RA/s1600/allthebooks.jpg)
+<figure class="post-figure">
+  <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgl9AUfRPy3RstWf5Jb60AkA1bwIwjnxHsFiYCT0ru8y9-05UWwrhSDfqiMwcwj4t-lrEQmUYCoYuHnH8rqe9slKfo51yK9H0w4VKZIzbZLZVgxfW8yVQfoadIhyphenhyphen4p_PWKDcLdMAzRf_RA/s1600/allthebooks.jpg" target="_blank" rel="noopener noreferrer">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgl9AUfRPy3RstWf5Jb60AkA1bwIwjnxHsFiYCT0ru8y9-05UWwrhSDfqiMwcwj4t-lrEQmUYCoYuHnH8rqe9slKfo51yK9H0w4VKZIzbZLZVgxfW8yVQfoadIhyphenhyphen4p_PWKDcLdMAzRf_RA/s320/allthebooks.jpg" alt="" loading="eager" decoding="async" />
+  </a>
+</figure>
 
   
 The title says "Must" but in fact, this is my recommendation for you as a developer. The following books changed my vision and the way I work, this took me from having spaghetti code to a more structured and easier to maintain code base. Also, helped me to improve my way of thinking in front of certain circumstances. Let's start:  
@@ -69,4 +73,8 @@ Every developer has been through the process of an interview to get a new job an
   
 This is my short list, hope you like it and get the best of them. If you have others recommendation, let me a comment below.  
 
-[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBA70m35AEozlvV-xQZ8YAmCacHEdULrmKmrqTNGz6ca3UhefXmTwT0grqEzsHXcXPTNcr4BnXrTCCK7VO-oDlo7DG4LJ0QHHqg5_DHM0ZF3MyHyWae21kRi3SdqYkUAVyB6jTi7hmWVk/s1600/67598513.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBA70m35AEozlvV-xQZ8YAmCacHEdULrmKmrqTNGz6ca3UhefXmTwT0grqEzsHXcXPTNcr4BnXrTCCK7VO-oDlo7DG4LJ0QHHqg5_DHM0ZF3MyHyWae21kRi3SdqYkUAVyB6jTi7hmWVk/s1600/67598513.jpg)
+<figure class="post-figure">
+  <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBA70m35AEozlvV-xQZ8YAmCacHEdULrmKmrqTNGz6ca3UhefXmTwT0grqEzsHXcXPTNcr4BnXrTCCK7VO-oDlo7DG4LJ0QHHqg5_DHM0ZF3MyHyWae21kRi3SdqYkUAVyB6jTi7hmWVk/s1600/67598513.jpg" target="_blank" rel="noopener noreferrer">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBA70m35AEozlvV-xQZ8YAmCacHEdULrmKmrqTNGz6ca3UhefXmTwT0grqEzsHXcXPTNcr4BnXrTCCK7VO-oDlo7DG4LJ0QHHqg5_DHM0ZF3MyHyWae21kRi3SdqYkUAVyB6jTi7hmWVk/s1600/67598513.jpg" alt="" loading="lazy" decoding="async" />
+  </a>
+</figure>

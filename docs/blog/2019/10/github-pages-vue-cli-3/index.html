@@ -4,7 +4,7 @@
         var theme = stored === 'light' || stored === 'dark' ? stored : 'dark'
         document.documentElement.setAttribute('data-theme', theme)
       })()
-    </script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="/favicon.ico"><title>GitHub Pages + Vue CLI 3</title><link rel="canonical" href="https://manuelmejia.io/blog/2019/10/github-pages-vue-cli-3"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/_astro/global.OehhK_Eq.css"><script async src="https://www.googletagmanager.com/gtag/js?id=UA-119694085-1"></script><script>
+    </script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="/favicon.ico"><title>GitHub Pages + Vue CLI 3</title><link rel="canonical" href="https://manuelmejia.io/blog/2019/10/github-pages-vue-cli-3"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/_astro/global.nFXxFcdE.css"><script async src="https://www.googletagmanager.com/gtag/js?id=UA-119694085-1"></script><script>
       window.dataLayer = window.dataLayer || []
       function gtag() {
         dataLayer.push(arguments)
@@ -44,45 +44,93 @@
       setTheme(next)
     })
   })()
-</script> <button type="button" class="site-nav__toggle" aria-expanded="false" aria-controls="site-nav-menu" aria-label="Open menu"> <span class="site-nav__toggle-label">Menu</span> <span class="site-nav__toggle-icon" aria-hidden="true"></span> </button> </div> </nav>  <main class="page-main page-main--post">  <div class="post-panel"> <a class="back" href="/blog">← All posts</a> <article> <header> <h1>GitHub Pages + Vue CLI 3</h1> <time datetime="2019-10-28T21:11:00.001Z"> October 28, 2019 </time> </header> <div class="prose">  <p><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKfQgBwVDrLS3dhEx7UjKdlNsGj95HPi2baSMK8CS3ryaMDgyy_zQn2OFdb6vh28aTg0OXY8LwZXWzQ07szqD3YCu59FYYNNeZVC04yc0PAtDL_e6Z8pkLbJZvLmJJGlX1qHgwdI5zggA/s1600/manuel+mejia+jr+Vue+CLI+%252B+GitHub+Pages.png"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKfQgBwVDrLS3dhEx7UjKdlNsGj95HPi2baSMK8CS3ryaMDgyy_zQn2OFdb6vh28aTg0OXY8LwZXWzQ07szqD3YCu59FYYNNeZVC04yc0PAtDL_e6Z8pkLbJZvLmJJGlX1qHgwdI5zggA/s640/manuel+mejia+jr+Vue+CLI+%2B+GitHub+Pages.png" alt=""></a></p>
-<p>In this post, I will show you how to run your Vue CLI 3 project on GitHub Pages in a few simple steps. GitHub Pages is ideally for your personal website, documentation, demos, or your <a href="https://cubicalconsulting.com/">wife’s website</a> 😊 … basically, any static project that you want to display to the world quickly.</p>
-<p>For the purpose of this tutorial, I will be using <a href="https://github.com/mejiamanuel57">mejiamanuel5</a>/<a href="https://github.com/mejiamanuel57/gh-pages-vue-cli-3">gh-pages-vue-cli-3</a>  a project that I created for a better demonstration. You can clone my repo, use your existing Vue CLI 3 project or create a new one. If you don’t know how to create one, this <a href="https://cli.vuejs.org/guide/creating-a-project.html#vue-create">guide</a> can help you.</p>
+</script> <button type="button" class="site-nav__toggle" aria-expanded="false" aria-controls="site-nav-menu" aria-label="Open menu"> <span class="site-nav__toggle-label">Menu</span> <span class="site-nav__toggle-icon" aria-hidden="true"></span> </button> </div> </nav>  <main class="page-main page-main--post">  <div class="post-panel"> <a class="back" href="/blog">← All posts</a> <article> <header> <h1>GitHub Pages + Vue CLI 3</h1> <time datetime="2019-10-28T21:11:00.001Z"> October 28, 2019 </time> </header> <div class="prose">  <figure class="post-figure">
+  <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKfQgBwVDrLS3dhEx7UjKdlNsGj95HPi2baSMK8CS3ryaMDgyy_zQn2OFdb6vh28aTg0OXY8LwZXWzQ07szqD3YCu59FYYNNeZVC04yc0PAtDL_e6Z8pkLbJZvLmJJGlX1qHgwdI5zggA/s1600/manuel+mejia+jr+Vue+CLI+%252B+GitHub+Pages.png" target="_blank" rel="noopener noreferrer">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKfQgBwVDrLS3dhEx7UjKdlNsGj95HPi2baSMK8CS3ryaMDgyy_zQn2OFdb6vh28aTg0OXY8LwZXWzQ07szqD3YCu59FYYNNeZVC04yc0PAtDL_e6Z8pkLbJZvLmJJGlX1qHgwdI5zggA/s640/manuel+mejia+jr+Vue+CLI+%252B+GitHub+Pages.png" alt="Vue CLI and GitHub Pages illustration" width="640" height="360" loading="eager" decoding="async">
+  </a>
+</figure>
+<p>In this post, I will show you how to run your Vue CLI 3 project on GitHub Pages in a few simple steps. GitHub Pages is ideally for your personal website, documentation, demos, or your <a href="https://cubicalconsulting.com/">wife’s website</a> 😊 … basically, any static project that you want to display to the world quickly.</p>
+<p>For the purpose of this tutorial, I will be using <a href="https://github.com/mejiamanuel57">mejiamanuel5</a>/<a href="https://github.com/mejiamanuel57/gh-pages-vue-cli-3">gh-pages-vue-cli-3</a> a project that I created for a better demonstration. You can clone my repo, use your existing Vue CLI 3 project or create a new one. If you don’t know how to create one, this <a href="https://cli.vuejs.org/guide/creating-a-project.html#vue-create">guide</a> can help you.</p>
 <p>Ready? let’s start:</p>
-<h3 id="1-at-the-root-of-your-project-create-a-file-calleddeployshand-add-this-script">1) At the root of your project create a file called deploy.sh and add this script:</h3>
-<p># abort on errors<br>
-set -e</p>
-<p># build<br>
-echo Linting..<br>
-npm run lint<br>
-echo Building. this may take a minute…<br>
-npm run build</p>
-<p># if you are deploying to a custom domain add a CNAME (uncomment the next 3 lines)<br>
-#cd docs<br>
-#echo ‘yourcustomdomain.com’ > CNAME<br>
-#cd -</p>
-<p># deploy<br>
-echo Deploying..<br>
-git add -A<br>
-git commit -m ‘deploy’<br>
-git push -f <a href="https://github.com/mejiamanuel57/gh-pages-vue-cli-3.git">https://github.com/mejiamanuel57/gh-pages-vue-cli-3.git</a> master</p>
+<h3 id="1-at-the-root-of-your-project-create-a-file-called-deploysh-and-add-this-script">1) At the root of your project create a file called deploy.sh and add this script:</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#6A737D"># abort on errors</span></span>
+<span class="line"><span style="color:#79B8FF">set</span><span style="color:#79B8FF"> -e</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#6A737D"># build</span></span>
+<span class="line"><span style="color:#79B8FF">echo</span><span style="color:#9ECBFF"> Linting..</span></span>
+<span class="line"><span style="color:#B392F0">npm</span><span style="color:#9ECBFF"> run</span><span style="color:#9ECBFF"> lint</span></span>
+<span class="line"><span style="color:#79B8FF">echo</span><span style="color:#9ECBFF"> Building.</span><span style="color:#9ECBFF"> this</span><span style="color:#9ECBFF"> may</span><span style="color:#9ECBFF"> take</span><span style="color:#9ECBFF"> a</span><span style="color:#9ECBFF"> minute...</span></span>
+<span class="line"><span style="color:#B392F0">npm</span><span style="color:#9ECBFF"> run</span><span style="color:#9ECBFF"> build</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#6A737D"># if you are deploying to a custom domain add a CNAME (uncomment the next 3 lines)</span></span>
+<span class="line"><span style="color:#6A737D">#cd docs</span></span>
+<span class="line"><span style="color:#6A737D">#echo 'yourcustomdomain.com' > CNAME</span></span>
+<span class="line"><span style="color:#6A737D">#cd -</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#6A737D"># deploy</span></span>
+<span class="line"><span style="color:#79B8FF">echo</span><span style="color:#9ECBFF"> Deploying..</span></span>
+<span class="line"><span style="color:#B392F0">git</span><span style="color:#9ECBFF"> add</span><span style="color:#79B8FF"> -A</span></span>
+<span class="line"><span style="color:#B392F0">git</span><span style="color:#9ECBFF"> commit</span><span style="color:#79B8FF"> -m</span><span style="color:#9ECBFF"> 'deploy'</span></span>
+<span class="line"><span style="color:#B392F0">git</span><span style="color:#9ECBFF"> push</span><span style="color:#79B8FF"> -f</span><span style="color:#9ECBFF"> https://github.com/mejiamanuel57/gh-pages-vue-cli-3.git</span><span style="color:#9ECBFF"> master</span></span>
+<span class="line"></span></code></pre>
 <p>Substitute <strong>mejiamanuel57</strong> with your GitHub username and <strong>gh-pages-vue-cli-3</strong> with the name of the repo you are pointing to. This script will lint, commit and deploy your code to GitHub.</p>
 <h3 id="2-in-your-packagejson-change-your-scripts-section-for-this">2) In your package.json, change your “scripts”: section for this:</h3>
-<p>“scripts”: { “dev”: “vue-cli-service serve —open”, “build”: “vue-cli-service build —dest docs”, “lint”: “vue-cli-service lint”, “deploy”: “bash deploy.sh” },</p>
-<p>Now your output directory for the <strong>“build”</strong> will be <strong>docs</strong> (We will use this directory in GitHub Pages later)<strong>.</strong>  Also we have added <strong>“deploy”:</strong> to run the script from step 1.</p>
-<h3 id="3-at-the-root-of-your-project-create-vueconfigjsand-add-this-configuration">3) At the root of your project create vue.config.js and add this configuration:</h3>
-<p>module.exports = { publicPath: process.env.NODE_ENV === ‘production’ ? ‘/gh-pages-vue-cli-3/’ : ’/’ }</p>
-<p>Substitute <strong>gh-pages-vue-cli-3</strong> with the name of your repo. This will tell GitHub Pages where your public path starts.</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="json"><code><span class="line"><span style="color:#9ECBFF">"scripts"</span><span style="color:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#79B8FF">  "dev"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"vue-cli-service serve --open"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">  "build"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"vue-cli-service build --dest docs"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">  "lint"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"vue-cli-service lint"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">  "deploy"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"bash deploy.sh"</span></span>
+<span class="line"><span style="color:#E1E4E8">},</span></span>
+<span class="line"></span></code></pre>
+<p>Now your output directory for the <strong>“build”</strong> will be <strong>docs</strong> (We will use this directory in GitHub Pages later)<strong>.</strong> Also we have added <strong>“deploy”:</strong> to run the script from step 1.</p>
+<h3 id="3-at-the-root-of-your-project-create-vueconfigjs-and-add-this-configuration">3) At the root of your project create vue.config.js and add this configuration:</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="javascript"><code><span class="line"><span style="color:#79B8FF">module</span><span style="color:#E1E4E8">.</span><span style="color:#79B8FF">exports</span><span style="color:#F97583"> =</span><span style="color:#E1E4E8"> {</span></span>
+<span class="line"><span style="color:#E1E4E8">  publicPath: process.env.</span><span style="color:#79B8FF">NODE_ENV</span><span style="color:#F97583"> ===</span><span style="color:#9ECBFF"> 'production'</span><span style="color:#F97583"> ?</span><span style="color:#9ECBFF"> '/gh-pages-vue-cli-3/'</span><span style="color:#F97583"> :</span><span style="color:#9ECBFF"> '/'</span></span>
+<span class="line"><span style="color:#E1E4E8">}</span></span>
+<span class="line"></span></code></pre>
+<p>Substitute <strong>gh-pages-vue-cli-3</strong> with the name of your repo. This will tell GitHub Pages where your public path starts.</p>
 <h3 id="4-now-in-your-terminal-run-npm-run-deploy-to-build-and-deploy">4) Now, in your terminal run npm run deploy to build and deploy.</h3>
-<h3 id="5-on-github-go-toyour-repo---settings--github-pages----source-and-select-master-branch-docs-folder">5) On GitHub go to your repo -> settings -> GitHub Pages - > Source and select master branch /docs folder</h3>
-<p><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjLkOZcqxWckUdm8xyXiAXgO11N0GfbtMuonI3K4qw1tvAU0g67hVpW7reTU4coBG9qR0GQ14L5YJjsInGoAau9ASBYO8Z6CAHnF56AYZ72zbRrllSaYowSQKM3rRid_IgapRuxTieADwg/s1600/Capture.PNG"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjLkOZcqxWckUdm8xyXiAXgO11N0GfbtMuonI3K4qw1tvAU0g67hVpW7reTU4coBG9qR0GQ14L5YJjsInGoAau9ASBYO8Z6CAHnF56AYZ72zbRrllSaYowSQKM3rRid_IgapRuxTieADwg/s640/Capture.PNG" alt=""></a></p>
-<h3 id="bonus-if-you-want-to-improve-the-seo-and-routing-ofyour-vue-project-add-theprerender-spa-pluginpackage">🌟Bonus: if you want to improve the SEO and routing of your Vue project, add the <a href="https://github.com/chrisvfritz/prerender-spa-plugin">prerender-spa-plugin</a> package:</h3>
-<h3 id="1-run-npm-install--d-prerender-spa-plugin">1) Run  npm install -D prerender-spa-plugin</h3>
-<h3 id="2-change-yourvueconfigjsfor-this">2) Change your vue.config.js for this:</h3>
-<p>const path = require(‘path’) const PrerenderSPAPlugin = require(‘prerender-spa-plugin’) const Renderer = PrerenderSPAPlugin.PuppeteerRenderer module.exports = { publicPath: process.env.NODE_ENV === ‘production’ ? ‘/gh-pages-vue-cli-3/’ : ’/’, configureWebpack: (config) => { if (process.env.NODE_ENV !== ‘production’) return return { plugins: [ new PrerenderSPAPlugin({ staticDir: path.join(__dirname, ‘docs’), routes: [’/’, ‘/about’], minify: { collapseBooleanAttributes: true, collapseWhitespace: true, decodeEntities: true, keepClosingSlash: true, sortAttributes: true }, renderer: new Renderer({ headless: true }) }) ] } } }</p>
-<p>Substitute <strong>gh-pages-vue-cli-3</strong> with the name of your repo and use <strong>routes: []</strong>  to add the routes of your current project.</p>
-<p><strong>Note</strong>: if you are going to use a custom domain (<a href="http://www.mydomain.com">www.mydomain.com</a>) remove or comment the <strong>publiPath</strong> line: <br>
-publicPath: process.env.NODE_ENV === ‘production’ ? ‘/gh-pages-vue-cli-3/’ : ’/‘,</p>
-<h3 id="3-and-runnpm-run-deploy-in-your-terminal">3) …and run npm run deploy in your terminal.</h3>
+<h3 id="5-on-github-go-to-your-repo---settings---github-pages----source-and-select-master-branch-docs-folder">5) On GitHub go to your repo -> settings -> GitHub Pages - > Source and select master branch /docs folder</h3>
+<figure class="post-figure">
+  <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjLkOZcqxWckUdm8xyXiAXgO11N0GfbtMuonI3K4qw1tvAU0g67hVpW7reTU4coBG9qR0GQ14L5YJjsInGoAau9ASBYO8Z6CAHnF56AYZ72zbRrllSaYowSQKM3rRid_IgapRuxTieADwg/s1600/Capture.PNG" target="_blank" rel="noopener noreferrer">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjLkOZcqxWckUdm8xyXiAXgO11N0GfbtMuonI3K4qw1tvAU0g67hVpW7reTU4coBG9qR0GQ14L5YJjsInGoAau9ASBYO8Z6CAHnF56AYZ72zbRrllSaYowSQKM3rRid_IgapRuxTieADwg/s640/Capture.PNG" alt="GitHub Pages source settings: master branch and docs folder" width="640" height="360" loading="lazy" decoding="async">
+  </a>
+</figure>
+<h3 id="bonus-if-you-want-to-improve-the-seo-and-routing-of-your-vue-project-add-the-prerender-spa-plugin-package">🌟Bonus: if you want to improve the SEO and routing of your Vue project, add the <a href="https://github.com/chrisvfritz/prerender-spa-plugin">prerender-spa-plugin</a> package:</h3>
+<h3 id="1-run-npm-install--d-prerender-spa-plugin">1) Run npm install -D prerender-spa-plugin</h3>
+<h3 id="2-change-your-vueconfigjs-for-this">2) Change your vue.config.js for this:</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="javascript"><code><span class="line"><span style="color:#F97583">const</span><span style="color:#79B8FF"> path</span><span style="color:#F97583"> =</span><span style="color:#B392F0"> require</span><span style="color:#E1E4E8">(</span><span style="color:#9ECBFF">'path'</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#F97583">const</span><span style="color:#79B8FF"> PrerenderSPAPlugin</span><span style="color:#F97583"> =</span><span style="color:#B392F0"> require</span><span style="color:#E1E4E8">(</span><span style="color:#9ECBFF">'prerender-spa-plugin'</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#F97583">const</span><span style="color:#79B8FF"> Renderer</span><span style="color:#F97583"> =</span><span style="color:#E1E4E8"> PrerenderSPAPlugin.PuppeteerRenderer</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#79B8FF">module</span><span style="color:#E1E4E8">.</span><span style="color:#79B8FF">exports</span><span style="color:#F97583"> =</span><span style="color:#E1E4E8"> {</span></span>
+<span class="line"><span style="color:#E1E4E8">  publicPath: process.env.</span><span style="color:#79B8FF">NODE_ENV</span><span style="color:#F97583"> ===</span><span style="color:#9ECBFF"> 'production'</span><span style="color:#F97583"> ?</span><span style="color:#9ECBFF"> '/gh-pages-vue-cli-3/'</span><span style="color:#F97583"> :</span><span style="color:#9ECBFF"> '/'</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#B392F0">  configureWebpack</span><span style="color:#E1E4E8">: (</span><span style="color:#FFAB70">config</span><span style="color:#E1E4E8">) </span><span style="color:#F97583">=></span><span style="color:#E1E4E8"> {</span></span>
+<span class="line"><span style="color:#F97583">    if</span><span style="color:#E1E4E8"> (process.env.</span><span style="color:#79B8FF">NODE_ENV</span><span style="color:#F97583"> !==</span><span style="color:#9ECBFF"> 'production'</span><span style="color:#E1E4E8">) </span><span style="color:#F97583">return</span></span>
+<span class="line"><span style="color:#F97583">    return</span><span style="color:#E1E4E8"> {</span></span>
+<span class="line"><span style="color:#E1E4E8">      plugins: [</span></span>
+<span class="line"><span style="color:#F97583">        new</span><span style="color:#B392F0"> PrerenderSPAPlugin</span><span style="color:#E1E4E8">({</span></span>
+<span class="line"><span style="color:#E1E4E8">          staticDir: path.</span><span style="color:#B392F0">join</span><span style="color:#E1E4E8">(__dirname, </span><span style="color:#9ECBFF">'docs'</span><span style="color:#E1E4E8">),</span></span>
+<span class="line"><span style="color:#E1E4E8">          routes: [</span><span style="color:#9ECBFF">'/'</span><span style="color:#E1E4E8">, </span><span style="color:#9ECBFF">'/about'</span><span style="color:#E1E4E8">],</span></span>
+<span class="line"><span style="color:#E1E4E8">          minify: {</span></span>
+<span class="line"><span style="color:#E1E4E8">            collapseBooleanAttributes: </span><span style="color:#79B8FF">true</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#E1E4E8">            collapseWhitespace: </span><span style="color:#79B8FF">true</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#E1E4E8">            decodeEntities: </span><span style="color:#79B8FF">true</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#E1E4E8">            keepClosingSlash: </span><span style="color:#79B8FF">true</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#E1E4E8">            sortAttributes: </span><span style="color:#79B8FF">true</span></span>
+<span class="line"><span style="color:#E1E4E8">          },</span></span>
+<span class="line"><span style="color:#E1E4E8">          renderer: </span><span style="color:#F97583">new</span><span style="color:#B392F0"> Renderer</span><span style="color:#E1E4E8">({ headless: </span><span style="color:#79B8FF">true</span><span style="color:#E1E4E8"> })</span></span>
+<span class="line"><span style="color:#E1E4E8">        })</span></span>
+<span class="line"><span style="color:#E1E4E8">      ]</span></span>
+<span class="line"><span style="color:#E1E4E8">    }</span></span>
+<span class="line"><span style="color:#E1E4E8">  }</span></span>
+<span class="line"><span style="color:#E1E4E8">}</span></span>
+<span class="line"></span></code></pre>
+<p>Substitute <strong>gh-pages-vue-cli-3</strong> with the name of your repo and use <strong>routes: []</strong> to add the routes of your current project.</p>
+<p><strong>Note</strong>: if you are going to use a custom domain (<a href="http://www.mydomain.com">www.mydomain.com</a>) remove or comment the <strong>publiPath</strong> line:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="javascript"><code><span class="line"><span style="color:#B392F0">publicPath</span><span style="color:#E1E4E8">: process.env.</span><span style="color:#79B8FF">NODE_ENV</span><span style="color:#F97583"> ===</span><span style="color:#9ECBFF"> 'production'</span><span style="color:#F97583"> ?</span><span style="color:#9ECBFF"> '/gh-pages-vue-cli-3/'</span><span style="color:#F97583"> :</span><span style="color:#9ECBFF"> '/'</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"></span></code></pre>
+<h3 id="3-and-run-npm-run-deploy-in-your-terminal">3) …and run npm run deploy in your terminal.</h3>
 <p>That’s all, enjoy your Vue project hosted on GitHub Pages with SEO optimizations.👍</p>
 <p><a href="https://github.com/mejiamanuel57/gh-pages-vue-cli-3">Source of the project.</a></p>
 <p>I hope this post helps you. If you have any question please, leave a comment, also stay tuned for the updates about how to run a Vue CLI 4 project on GitHub Pages.</p>  </div> </article> </div>  </main> <footer class="site-footer"> <p>© 2026 Manuel Mejia</p> <p>

@@ -4,7 +4,7 @@
         var theme = stored === 'light' || stored === 'dark' ? stored : 'dark'
         document.documentElement.setAttribute('data-theme', theme)
       })()
-    </script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="/favicon.ico"><title>A Closer Look at Pair Programming</title><link rel="canonical" href="https://manuelmejia.io/blog/2021/06/a-closer-look-at-pair-programming"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/_astro/global.OehhK_Eq.css"><script async src="https://www.googletagmanager.com/gtag/js?id=UA-119694085-1"></script><script>
+    </script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="/favicon.ico"><title>A Closer Look at Pair Programming</title><link rel="canonical" href="https://manuelmejia.io/blog/2021/06/a-closer-look-at-pair-programming"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/_astro/global.nFXxFcdE.css"><script async src="https://www.googletagmanager.com/gtag/js?id=UA-119694085-1"></script><script>
       window.dataLayer = window.dataLayer || []
       function gtag() {
         dataLayer.push(arguments)
@@ -44,12 +44,13 @@
       setTheme(next)
     })
   })()
-</script> <button type="button" class="site-nav__toggle" aria-expanded="false" aria-controls="site-nav-menu" aria-label="Open menu"> <span class="site-nav__toggle-label">Menu</span> <span class="site-nav__toggle-icon" aria-hidden="true"></span> </button> </div> </nav>  <main class="page-main page-main--post">  <div class="post-panel"> <a class="back" href="/blog">← All posts</a> <article> <header> <h1>A Closer Look at Pair Programming</h1> <time datetime="2021-06-30T12:30:00.255Z"> June 30, 2021 </time> </header> <div class="prose">  <p><img src="https://lh6.googleusercontent.com/Bd02WeGwx1NY9jmipswavpA467ayU75KULcIamJPgY5qszRZJUtFrkd5H8zEcMc1dyvefbUDIAeu4qoRKEZ2PqYZLfxZjZ63Ff5VUJX_YWBP_1XoWuyCjvSadUZIZMP2m_yZLJwkr7A=s0" alt=""></p>
+</script> <button type="button" class="site-nav__toggle" aria-expanded="false" aria-controls="site-nav-menu" aria-label="Open menu"> <span class="site-nav__toggle-label">Menu</span> <span class="site-nav__toggle-icon" aria-hidden="true"></span> </button> </div> </nav>  <main class="page-main page-main--post">  <div class="post-panel"> <a class="back" href="/blog">← All posts</a> <article> <header> <h1>A Closer Look at Pair Programming</h1> <time datetime="2021-06-30T12:30:00.255Z"> June 30, 2021 </time> </header> <div class="prose">  <figure class="post-figure">
+  <img src="https://lh6.googleusercontent.com/Bd02WeGwx1NY9jmipswavpA467ayU75KULcIamJPgY5qszRZJUtFrkd5H8zEcMc1dyvefbUDIAeu4qoRKEZ2PqYZLfxZjZ63Ff5VUJX_YWBP_1XoWuyCjvSadUZIZMP2m_yZLJwkr7A=s0" alt="" loading="eager" decoding="async">
+</figure>
 <p>Last June 11th, I had the opportunity to participate as a speaker in the <a href="https://geekle.us/vue"><strong>Vue.js Global Summit by Gleekle</strong></a> to talk about one of my favorite topics, Pair Programming. My intention with this talk was to motivate teams to adopt this wonderful technique to improve their productivity.</p>
 <p>Here I bring you a summary, we will be covering:</p>
 <ul>
-<li>**What is Pair Programming?<br>
-**</li>
+<li><strong>What is Pair Programming?</strong></li>
 <li><strong>Benefits of Pair Programming</strong></li>
 <li><strong>Pair Programming styles</strong></li>
 <li><strong>Implementing Pair Programming (tips and tricks)</strong></li>
@@ -80,7 +81,9 @@
 <p>During this pandemic, the concept could change a little bit since usually, people are not physically in the same location so it’s more sharing the screen using zoom, slack or similar software. But you get the idea.</p>
 <p>Also, Pair Programming is a fundamental part of Extreme Programming which is an agile software development framework that aims to produce higher quality software and higher quality of life for the development team.</p>
 <h2 id="what-are-the-benefits-of-pair-programming"><strong>What are the benefits of Pair Programming?</strong></h2>
-<p><img src="https://lh5.googleusercontent.com/0jZ5Zb0XWF_GsYWCTSb1e2MjXObJDSfJFIe8eyPP2_pyP5vUeSjE2YlpxmtQqGODR0DrYwo8M9SMO2hwxZf7hA10By8tCiGS173VS07FyhPrvrj10S0ZR_KQ3MslfEjUxVci6gEC-kE=w320-h180" alt=""></p>
+<figure class="post-figure">
+  <img src="https://lh5.googleusercontent.com/0jZ5Zb0XWF_GsYWCTSb1e2MjXObJDSfJFIe8eyPP2_pyP5vUeSjE2YlpxmtQqGODR0DrYwo8M9SMO2hwxZf7hA10By8tCiGS173VS07FyhPrvrj10S0ZR_KQ3MslfEjUxVci6gEC-kE=w320-h180" alt="" width="320" height="180" loading="lazy" decoding="async">
+</figure>
 <h4 id="shared-knowledge"><strong>Shared knowledge</strong></h4>
 <p>The level of experience within team members varies, sometimes per technology, sometimes per codebase familiarity, and even per domain knowledge. So one of the fastest ways to put your team up to speed in any particular knowledge is by pair programming. Let me give you an example. Your team decides to adopt a new JavaScript Framework (in this case Vue.js, yes! my favorite one). Usually, some developers are going to get the fundamental concept super fast, and probably they are going to start working sooner than other team members (and that’s totally fine), or sometimes the other members are more focused on another part of the application, so at some point, the team could be unsynchronized, In this situation, the fastest way to sync up your team is by having some pair programming sessions between the ones that already know how to use Vue.js in this example, with the other part that is not familiarized yet.</p>
 <h4 id="two-heads-are-better-than-one"><strong>Two heads are better than one</strong></h4>
@@ -97,11 +100,10 @@
 <p>I know that some people think that also developers outside of the pair programming session need to participate in the PRs and I agree, but usually, those scenarios are based on code that could affect other teams or big refactorings, in those cases, another pair of eyes should be involved.</p>
 <h4 id="open-communication"><strong>Open communication</strong></h4>
 <p>We are told that developers are shy, antisocial and that we like to work in isolation, this is a mistaken stereotype. We are humans, and humans are social creatures, that’s a necessity, not a luxury. So one of the biggest benefits of pair programming is we receive more human interaction more frequently. We get to know each other better and that improves the relations between the developers, we feel more confident about expressing any concerns, so any blocker is removed faster and the productivity skyrocket.</p>
-<h2 id=""></h2>
-<p><strong>Pair Programming Styles</strong></p>
-<p>**</p>
-<p><img src="https://lh4.googleusercontent.com/W3DfuN_fSJSBVY4Tum4fJsoJEWV0YbQEn3BqTpJF_GRR3MUFh4j8MbzuKoJt0ZQ_ygoKbRUPnGctRqtt56DB37EXjR6RhjAv0UmkWoL5oJdvH9HinVwziucsLWJi-hdvw_UDlujoSPY=w320-h180" alt=""></p>
-<p>**</p>
+<h2 id="pair-programming-styles"><strong>Pair Programming Styles</strong></h2>
+<figure class="post-figure">
+  <img src="https://lh4.googleusercontent.com/W3DfuN_fSJSBVY4Tum4fJsoJEWV0YbQEn3BqTpJF_GRR3MUFh4j8MbzuKoJt0ZQ_ygoKbRUPnGctRqtt56DB37EXjR6RhjAv0UmkWoL5oJdvH9HinVwziucsLWJi-hdvw_UDlujoSPY=w320-h180" alt="" width="320" height="180" loading="lazy" decoding="async">
+</figure>
 <h4 id="driver-and-navigator"><strong>Driver and Navigator</strong></h4>
 <p>Possibly, this is the most used style. The name comes from the way two travelers might negotiate a car trip around an unfamiliar territory. The Driver is the person at the wheel, in this case at the keyboard. The driver types the code and stays focused on the current task, ignoring larger issues for the moment.</p>
 <p>A driver should always talk about what she/he is thinking and doing. The Navigator reviews the code, gives directions, and shares thoughts. The navigator also has an eye on the larger issues, bugs, and makes notes of potential next steps or obstacles.</p>
@@ -123,7 +125,9 @@
 <p>Besides the styles, there is also another form of pair programming, same rules, the only difference is that it involved 3 or more developers, that’s what we call Mob Programming. The collaboration is extended to everyone on the team, while still using a single computer for writing the code.</p>
 <p>Usually, you would like to use mob programming to tackle complex tasks that may involved people with different pieces of knowledge or to share knowledge. You can use the previously mentioned tour style for a better experience.</p>
 <h2 id="implementing-pair-programming-tips-and-tricks"><strong>Implementing Pair Programming (tips and tricks)</strong></h2>
-<p><img src="https://lh3.googleusercontent.com/HccJltpM22l2EWPXvGVyP7JkZpcG3UaHJyIOiEPZdMRVsGQZwLHGVCtTnAg_RwLuUboHmSGxJi-Y7iWvNGDshaWp7BK2kd20lGH_CB7oZhyXsC1LKwghGF_dlC7lLQHBsT8GhqgxZUA=w320-h212" alt=""></p>
+<figure class="post-figure">
+  <img src="https://lh3.googleusercontent.com/HccJltpM22l2EWPXvGVyP7JkZpcG3UaHJyIOiEPZdMRVsGQZwLHGVCtTnAg_RwLuUboHmSGxJi-Y7iWvNGDshaWp7BK2kd20lGH_CB7oZhyXsC1LKwghGF_dlC7lLQHBsT8GhqgxZUA=w320-h212" alt="" width="320" height="212" loading="lazy" decoding="async">
+</figure>
 <h4 id="how-to-start"><strong>How to start?</strong></h4>
 <p>Ok, at this point we have selected our pair programming style… But how to start adopting pair programming for the first time. Here I going to give some tips that have worked for me. Start small. In the first week, I will recommend you to have 2 or 3 pair programming sessions on different days and no more than 3 hours per each of them. That will give a sense of what it feels like, also, will avoid some overwhelming sentiment that I will talk about later. Select well-defined tasks. Since this is going to be a new experience, we would like to avoid unpleasant feelings, and some structure can help us with that, therefore, I recommend starting pair programming on well-defined tasks and preferably, the small ones. Assess the experience. It is recommended to discuss the experience of the first pair programming sessions in order to know what the pair liked and what the pair didn’t like, so that will improve the upcoming ones.</p>
 <h4 id="scheduling-sessions"><strong>Scheduling sessions</strong></h4>

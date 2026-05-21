@@ -5,7 +5,11 @@ description: ""
 featured: true
 ---
 
-<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto;"><tbody><tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi836IQyIbplW5TN71WPza6hqmYUnijuwfKhBQjCfSYAmsELZ3fGSQl1wiHvgt0fWhiLv5ClTq7b96LVIVcr5L2UamS3srYi8zn-zfBi9qNZ0V2II3ikpJsXw-m3BPCy7p9XUqYBrcOPm73Lrecq8qWfS3-b1NLHcskOOWZgrdIOqT-WqXBIMIER6npThw/s2000/Platt-Classical-Post.png" style="margin-left: auto; margin-right: auto;"><img alt="Yannick Nézet-Séguin -Photograph by Hiroyuki Ito / Getty" border="0" data-original-height="1333" data-original-width="2000" height="266" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi836IQyIbplW5TN71WPza6hqmYUnijuwfKhBQjCfSYAmsELZ3fGSQl1wiHvgt0fWhiLv5ClTq7b96LVIVcr5L2UamS3srYi8zn-zfBi9qNZ0V2II3ikpJsXw-m3BPCy7p9XUqYBrcOPm73Lrecq8qWfS3-b1NLHcskOOWZgrdIOqT-WqXBIMIER6npThw/w400-h266/Platt-Classical-Post.png" title="Yannick Nézet-Séguin -Photograph by Hiroyuki Ito / Getty" width="400"></a></td></tr><tr><td class="tr-caption" style="text-align: center;"><br></td></tr></tbody></table>
+<figure class="post-figure">
+  <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi836IQyIbplW5TN71WPza6hqmYUnijuwfKhBQjCfSYAmsELZ3fGSQl1wiHvgt0fWhiLv5ClTq7b96LVIVcr5L2UamS3srYi8zn-zfBi9qNZ0V2II3ikpJsXw-m3BPCy7p9XUqYBrcOPm73Lrecq8qWfS3-b1NLHcskOOWZgrdIOqT-WqXBIMIER6npThw/s2000/Platt-Classical-Post.png" target="_blank" rel="noopener noreferrer">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi836IQyIbplW5TN71WPza6hqmYUnijuwfKhBQjCfSYAmsELZ3fGSQl1wiHvgt0fWhiLv5ClTq7b96LVIVcr5L2UamS3srYi8zn-zfBi9qNZ0V2II3ikpJsXw-m3BPCy7p9XUqYBrcOPm73Lrecq8qWfS3-b1NLHcskOOWZgrdIOqT-WqXBIMIER6npThw/w400-h266/Platt-Classical-Post.png" alt="Yannick Nézet-Séguin conducting an orchestra — photograph by Hiroyuki Ito / Getty" width="400" height="266" loading="eager" decoding="async" />
+  </a>
+</figure>
 
 In the dynamic world of modern web development, micro frontends have emerged as a pivotal strategy to break down monolithic frontend applications into manageable, independently deployable units. For the past two years, I've had the pleasure of working with [single-spa](https://single-spa.js.org/) (yes, all in kebab-case), a framework that has revolutionized how we orchestrate these micro frontends. Let's talk about why single-spa is an excellent tool for managing micro frontends and how it simplifies the complexities of modern web architecture.
 
@@ -15,32 +19,33 @@ single-spa stands out as a robust framework that seamlessly orchestrates differe
 
 Here is a basic setup example:
 
+```javascript
 // root-config/src/index.js
 import { registerApplication, start } from "single-spa"
 
 // Register the Navigation Menu micro frontend (React)
 registerApplication({
   name: "@online-store/navigation-menu",
-  app: () \=> System.import("@online-store/navigation-menu"),
-  activeWhen: () \=> true // always visible
-
+  app: () => System.import("@online-store/navigation-menu"),
+  activeWhen: () => true // always visible
 })
 
 // Register the Product List micro frontend (Vue)
 registerApplication({
   name: "@online-store/product-list",
-  app: () \=> System.import("@online-store/product-list"),
-  activeWhen: \["/product-list"\]
+  app: () => System.import("@online-store/product-list"),
+  activeWhen: ["/product-list"]
 })
 
 // Register the Cart micro frontend (Angular)
 registerApplication({
   name: "@online-store/cart",
-  app: () \=> System.import("@online-store/cart"),
-  activeWhen: \["/cart"\]
+  app: () => System.import("@online-store/cart"),
+  activeWhen: ["/cart"]
 })
 
 start()
+```
 
 ### Easy to Learn and Implement
 
@@ -62,18 +67,22 @@ A critical aspect of working with micro frontends is managing the communication 
 
 To create and dispatch a custom event, you can use the following example:
 
+```javascript
 // Create a custom event
-const event \= new CustomEvent('myCustomEvent', { detail: { key: 'value' } })
+const event = new CustomEvent('myCustomEvent', { detail: { key: 'value' } })
 
 // Dispatch the custom event
 window.dispatchEvent(event)
+```
 
 Listening for the event in another micro frontend is equally straightforward:
 
+```javascript
 // Listen for the custom event
-window.addEventListener('myCustomEvent', (event) \=> {
+window.addEventListener('myCustomEvent', (event) => {
   console.log(event.detail); // { key: 'value' }
 })
+```
 
 Using custom events allows different micro frontends to communicate without tightly coupling their implementations. This approach maintains the independence of each micro frontend while enabling seamless interaction.
 

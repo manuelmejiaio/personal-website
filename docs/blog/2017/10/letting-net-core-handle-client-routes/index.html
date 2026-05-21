@@ -4,7 +4,7 @@
         var theme = stored === 'light' || stored === 'dark' ? stored : 'dark'
         document.documentElement.setAttribute('data-theme', theme)
       })()
-    </script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="/favicon.ico"><title>.NET Core handling Client-Side Routes</title><link rel="canonical" href="https://manuelmejia.io/blog/2017/10/letting-net-core-handle-client-routes"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/_astro/global.OehhK_Eq.css"><script async src="https://www.googletagmanager.com/gtag/js?id=UA-119694085-1"></script><script>
+    </script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="/favicon.ico"><title>.NET Core handling Client-Side Routes</title><link rel="canonical" href="https://manuelmejia.io/blog/2017/10/letting-net-core-handle-client-routes"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/_astro/global.nFXxFcdE.css"><script async src="https://www.googletagmanager.com/gtag/js?id=UA-119694085-1"></script><script>
       window.dataLayer = window.dataLayer || []
       function gtag() {
         dataLayer.push(arguments)
@@ -44,29 +44,32 @@
       setTheme(next)
     })
   })()
-</script> <button type="button" class="site-nav__toggle" aria-expanded="false" aria-controls="site-nav-menu" aria-label="Open menu"> <span class="site-nav__toggle-label">Menu</span> <span class="site-nav__toggle-icon" aria-hidden="true"></span> </button> </div> </nav>  <main class="page-main page-main--post">  <div class="post-panel"> <a class="back" href="/blog">← All posts</a> <article> <header> <h1>.NET Core handling Client-Side Routes</h1> <time datetime="2017-10-30T18:44:00.001Z"> October 30, 2017 </time> </header> <div class="prose">  <p><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdivHE8XioJXmALRcWPcV3ImYUdddicf4Msnv31cuiyB932q-cNALvsEqAnVtw00XRvf23TOvpKPbccJ1srMcOIRy_2Wp3HC8wquTuj4ScNAQ2FpI8hRHboMEQsfHbNLcFznUH4BboZJY/s1600/f73.png"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdivHE8XioJXmALRcWPcV3ImYUdddicf4Msnv31cuiyB932q-cNALvsEqAnVtw00XRvf23TOvpKPbccJ1srMcOIRy_2Wp3HC8wquTuj4ScNAQ2FpI8hRHboMEQsfHbNLcFznUH4BboZJY/s320/f73.png" alt=""></a></p>
-<p>If you are using any client-side framework like <a href="https://vuejs.org/">Vue</a>, <a href="https://angular.io/">Angular</a>, <a href="https://facebook.github.io/react/">React</a> and so, you are probably doing client-side routing which is letting the browser handles the routes E.g.  myapp.com/about, myapp.com/account/user etc…</p>
-<p>By default, the server only recognizes the root (/) and if you try to refresh the page (f5) or enter directly the URL myapp.com/about  you will get <strong>404 ERROR</strong> because you are sending an HTTP request to the server in the route /about,  but your server doesn’t handle routes different from (/).</p>
-<p>To solve this problem I found a really <a href="http://nice%20approuch/">nice approach</a> which is a simple fallback handler in the <code>**Startup.cs** of our .NET Core app:</code> <br>
-<code></code></p>
-<p>public void Configure(IApplicationBuilder app, IHostingEnvironment env, ILoggerFactory loggerFactory)
-{
-…Your configuration
-app.UseMvc(routes =>
-{
-routes.MapRoute(
-name: “default”,
-template: “{controller=Home}/{action=Index}/{id?}”);
-});
-//handle client side routes
-app.Run(async (context) =>
-{
-context.Response.ContentType = “text/html”;
-await context.Response.SendFileAsync(Path.Combine(env.WebRootPath, “index.html”));
-});
-}
-}</p>
-<p><code>   </code>The code above will return the right route to the Browers avoiding the 404 error if the path exists.</p>
+</script> <button type="button" class="site-nav__toggle" aria-expanded="false" aria-controls="site-nav-menu" aria-label="Open menu"> <span class="site-nav__toggle-label">Menu</span> <span class="site-nav__toggle-icon" aria-hidden="true"></span> </button> </div> </nav>  <main class="page-main page-main--post">  <div class="post-panel"> <a class="back" href="/blog">← All posts</a> <article> <header> <h1>.NET Core handling Client-Side Routes</h1> <time datetime="2017-10-30T18:44:00.001Z"> October 30, 2017 </time> </header> <div class="prose">  <figure class="post-figure">
+  <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdivHE8XioJXmALRcWPcV3ImYUdddicf4Msnv31cuiyB932q-cNALvsEqAnVtw00XRvf23TOvpKPbccJ1srMcOIRy_2Wp3HC8wquTuj4ScNAQ2FpI8hRHboMEQsfHbNLcFznUH4BboZJY/s1600/f73.png" target="_blank" rel="noopener noreferrer">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdivHE8XioJXmALRcWPcV3ImYUdddicf4Msnv31cuiyB932q-cNALvsEqAnVtw00XRvf23TOvpKPbccJ1srMcOIRy_2Wp3HC8wquTuj4ScNAQ2FpI8hRHboMEQsfHbNLcFznUH4BboZJY/s320/f73.png" alt="Client-side routing with .NET Core" width="320" height="213" loading="eager" decoding="async">
+  </a>
+</figure>
+<p>If you are using any client-side framework like <a href="https://vuejs.org/">Vue</a>, <a href="https://angular.io/">Angular</a>, <a href="https://facebook.github.io/react/">React</a> and so, you are probably doing client-side routing which is letting the browser handles the routes E.g. myapp.com/about, myapp.com/account/user etc…</p>
+<p>By default, the server only recognizes the root (/) and if you try to refresh the page (f5) or enter directly the URL myapp.com/about you will get <strong>404 ERROR</strong> because you are sending an HTTP request to the server in the route /about, but your server doesn’t handle routes different from (/).</p>
+<p>To solve this problem I found a really nice approach which is a simple fallback handler in the <strong>Startup.cs</strong> of our .NET Core app:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="csharp"><code><span class="line"><span style="color:#F97583">public</span><span style="color:#F97583"> void</span><span style="color:#B392F0"> Configure</span><span style="color:#E1E4E8">(</span><span style="color:#B392F0">IApplicationBuilder</span><span style="color:#B392F0"> app</span><span style="color:#E1E4E8">, </span><span style="color:#B392F0">IHostingEnvironment</span><span style="color:#B392F0"> env</span><span style="color:#E1E4E8">, </span><span style="color:#B392F0">ILoggerFactory</span><span style="color:#B392F0"> loggerFactory</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#E1E4E8">{</span></span>
+<span class="line"><span style="color:#F97583">    ....</span><span style="color:#E1E4E8">Your configuration</span></span>
+<span class="line"><span style="color:#E1E4E8">    app.</span><span style="color:#B392F0">UseMvc</span><span style="color:#E1E4E8">(</span><span style="color:#B392F0">routes</span><span style="color:#F97583"> =></span></span>
+<span class="line"><span style="color:#E1E4E8">    {</span></span>
+<span class="line"><span style="color:#E1E4E8">        routes.</span><span style="color:#B392F0">MapRoute</span><span style="color:#E1E4E8">(</span></span>
+<span class="line"><span style="color:#B392F0">            name</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"default"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#B392F0">            template</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"{controller=Home}/{action=Index}/{id?}"</span><span style="color:#E1E4E8">);</span></span>
+<span class="line"><span style="color:#E1E4E8">    });</span></span>
+<span class="line"><span style="color:#6A737D">    //handle client side routes</span></span>
+<span class="line"><span style="color:#E1E4E8">    app.</span><span style="color:#B392F0">Run</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">async</span><span style="color:#E1E4E8"> (</span><span style="color:#B392F0">context</span><span style="color:#E1E4E8">) </span><span style="color:#F97583">=></span></span>
+<span class="line"><span style="color:#E1E4E8">    {</span></span>
+<span class="line"><span style="color:#E1E4E8">        context.Response.ContentType </span><span style="color:#F97583">=</span><span style="color:#9ECBFF"> "text/html"</span><span style="color:#E1E4E8">;</span></span>
+<span class="line"><span style="color:#F97583">        await</span><span style="color:#E1E4E8"> context.Response.</span><span style="color:#B392F0">SendFileAsync</span><span style="color:#E1E4E8">(Path.</span><span style="color:#B392F0">Combine</span><span style="color:#E1E4E8">(env.WebRootPath, </span><span style="color:#9ECBFF">"index.html"</span><span style="color:#E1E4E8">));</span></span>
+<span class="line"><span style="color:#E1E4E8">    });</span></span>
+<span class="line"><span style="color:#E1E4E8">}</span></span>
+<span class="line"></span></code></pre>
+<p>The code above will return the right route to the Browers avoiding the 404 error if the path exists.</p>
 <p>Do you have any question or a better approach? share with us in the comments.</p>  </div> </article> </div>  </main> <footer class="site-footer"> <p>© 2026 Manuel Mejia</p> <p>
 Made with
 <a href="https://astro.build/">Astro</a>

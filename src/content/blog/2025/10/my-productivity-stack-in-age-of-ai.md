@@ -13,7 +13,11 @@ Over the last few months, I’ve been on a mission to fine-tune my setup, and I�
 
 This is the digital engine. Make it fast, make it smart, and make it work for you.
 
-[![](https://blogger.googleusercontent.com/img/a/AVvXsEgv82p0UGV7DOXgcP1Uh5CldDtUZ4TXIZVUG6BbUtuUYkRf0QVQUwExBBWK0YjEGmjlL4oAlMJ-YeYfrdEGDsAKVPtvMMRO52UB7wkz0eLNOsNYO7ax70CDG1O48dy8xy4BguxsE7E_8b2yFNz8Wb6n7nANJE9zW9gIKsX-TzPy25ZentGipLI-fozuurY=w640-h292)](https://blogger.googleusercontent.com/img/a/AVvXsEgv82p0UGV7DOXgcP1Uh5CldDtUZ4TXIZVUG6BbUtuUYkRf0QVQUwExBBWK0YjEGmjlL4oAlMJ-YeYfrdEGDsAKVPtvMMRO52UB7wkz0eLNOsNYO7ax70CDG1O48dy8xy4BguxsE7E_8b2yFNz8Wb6n7nANJE9zW9gIKsX-TzPy25ZentGipLI-fozuurY)
+<figure class="post-figure">
+  <a href="https://blogger.googleusercontent.com/img/a/AVvXsEgv82p0UGV7DOXgcP1Uh5CldDtUZ4TXIZVUG6BbUtuUYkRf0QVQUwExBBWK0YjEGmjlL4oAlMJ-YeYfrdEGDsAKVPtvMMRO52UB7wkz0eLNOsNYO7ax70CDG1O48dy8xy4BguxsE7E_8b2yFNz8Wb6n7nANJE9zW9gIKsX-TzPy25ZentGipLI-fozuurY" target="_blank" rel="noopener noreferrer">
+    <img src="https://blogger.googleusercontent.com/img/a/AVvXsEgv82p0UGV7DOXgcP1Uh5CldDtUZ4TXIZVUG6BbUtuUYkRf0QVQUwExBBWK0YjEGmjlL4oAlMJ-YeYfrdEGDsAKVPtvMMRO52UB7wkz0eLNOsNYO7ax70CDG1O48dy8xy4BguxsE7E_8b2yFNz8Wb6n7nANJE9zW9gIKsX-TzPy25ZentGipLI-fozuurY" alt="Productivity software stack illustration" width="640" height="292" loading="eager" decoding="async" />
+  </a>
+</figure>
 
 ## **1\. The OS: [Linux/Ubuntu](https://ubuntu.com/desktop)**
 
@@ -82,7 +86,11 @@ Together, these tools turn Bash from “just the default” into a productivity 
 
 The journey to the metal extends to the desk: these are the physical tools that lock in my flow state.
 
-[![](https://blogger.googleusercontent.com/img/a/AVvXsEhjy_xgV8vGynHBErYfZPMepJWCnehM-imQUHIMKcXVF4BXvcQwkZAed_D6qWkv_uOp4L0dShVv-Hq5YDoK2mIkppl6x3mDLJsgGz4o-KHsxgU7zw6HwQvy4XY61aGXg54SkcsbjUoLjPJi12BnJ-wFZfgPy-MC3Z6dKJczaIBRJCL3vmlE0oBY8B48lYM=w640-h306)](https://blogger.googleusercontent.com/img/a/AVvXsEhjy_xgV8vGynHBErYfZPMepJWCnehM-imQUHIMKcXVF4BXvcQwkZAed_D6qWkv_uOp4L0dShVv-Hq5YDoK2mIkppl6x3mDLJsgGz4o-KHsxgU7zw6HwQvy4XY61aGXg54SkcsbjUoLjPJi12BnJ-wFZfgPy-MC3Z6dKJczaIBRJCL3vmlE0oBY8B48lYM)
+<figure class="post-figure">
+  <a href="https://blogger.googleusercontent.com/img/a/AVvXsEhjy_xgV8vGynHBErYfZPMepJWCnehM-imQUHIMKcXVF4BXvcQwkZAed_D6qWkv_uOp4L0dShVv-Hq5YDoK2mIkppl6x3mDLJsgGz4o-KHsxgU7zw6HwQvy4XY61aGXg54SkcsbjUoLjPJi12BnJ-wFZfgPy-MC3Z6dKJczaIBRJCL3vmlE0oBY8B48lYM" target="_blank" rel="noopener noreferrer">
+    <img src="https://blogger.googleusercontent.com/img/a/AVvXsEhjy_xgV8vGynHBErYfZPMepJWCnehM-imQUHIMKcXVF4BXvcQwkZAed_D6qWkv_uOp4L0dShVv-Hq5YDoK2mIkppl6x3mDLJsgGz4o-KHsxgU7zw6HwQvy4XY61aGXg54SkcsbjUoLjPJi12BnJ-wFZfgPy-MC3Z6dKJczaIBRJCL3vmlE0oBY8B48lYM" alt="Productivity hardware setup illustration" width="640" height="306" loading="lazy" decoding="async" />
+  </a>
+</figure>
 
 ## 1\. Monitor: [27" 4K  ( LG 27UP650)](https://www.amazon.com/LG-27UP850K-W-DisplayHDR-DisplayPort-Adjustable/dp/B0DS2TCW9L/ref=mp_s_a_1_4?crid=PEI14ZNQ9XQU&dib=eyJ2IjoiMSJ9.dWndF007FVKu6_6nQ6Dc0atkCQw3HwfzSeg5DVgyqsRU1cTx93IEeSuuayVdgM7YfIQ7qJnBg98u32LmsUEfXbnrpN8mZCeBtgR4Ghy0LQLsrbxVdSnvvoT0r_G9ELsV4xAsY7csijR_8joYSjQD_R-06l3kBkNImvJfBvMWZV_ObUpVKKuGtqJX35zS1gNxtOYshSjGiB0b5HL2kjTdnw.cF0MPUPTBlsfRRuB0EeKYcGjKe6w4IOpQvFVtr2rT38&dib_tag=se&keywords=lg%2B4k%2Bmonitor%2B27&qid=1761402384&sprefix=LG%2B4k%2Bmonitor%2Caps%2C139&sr=8-4&th=1&psc=1)
 

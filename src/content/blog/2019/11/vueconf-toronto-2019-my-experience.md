@@ -4,7 +4,11 @@ pubDate: "2019-11-30T18:16:00Z"
 description: ""
 ---
 
-[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizd2gUM1eBMRjgCQ2ZZoIRtMsostGBASooAtNlEyJ4cRtJzq_iENiJRJHsnv1RQn_dmQsaFpD5cDjzwsUUu4Zp8eyj_TeMqdVQU4jzn4sb9188ZhrTHcJIoBrT5nauN_sS8by3-vUqVf0/s640/manuel+mejia+jr+-++VueConfTO+2019++%25284%2529.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizd2gUM1eBMRjgCQ2ZZoIRtMsostGBASooAtNlEyJ4cRtJzq_iENiJRJHsnv1RQn_dmQsaFpD5cDjzwsUUu4Zp8eyj_TeMqdVQU4jzn4sb9188ZhrTHcJIoBrT5nauN_sS8by3-vUqVf0/s1600/manuel+mejia+jr+-++VueConfTO+2019++%25284%2529.jpg)
+<figure class="post-figure">
+  <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizd2gUM1eBMRjgCQ2ZZoIRtMsostGBASooAtNlEyJ4cRtJzq_iENiJRJHsnv1RQn_dmQsaFpD5cDjzwsUUu4Zp8eyj_TeMqdVQU4jzn4sb9188ZhrTHcJIoBrT5nauN_sS8by3-vUqVf0/s1600/manuel+mejia+jr+-++VueConfTO+2019++%25284%2529.jpg" target="_blank" rel="noopener noreferrer">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizd2gUM1eBMRjgCQ2ZZoIRtMsostGBASooAtNlEyJ4cRtJzq_iENiJRJHsnv1RQn_dmQsaFpD5cDjzwsUUu4Zp8eyj_TeMqdVQU4jzn4sb9188ZhrTHcJIoBrT5nauN_sS8by3-vUqVf0/s640/manuel+mejia+jr+-++VueConfTO+2019++%25284%2529.jpg" alt="Manuel Mejia Jr at VueConf Toronto 2019" width="640" height="480" loading="eager" decoding="async" />
+  </a>
+</figure>
 
   
 
@@ -84,4 +88,9 @@ If you are interested in learning Vue or you are already a Vue developer, I woul
 
   
 
-<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody><tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsowhyN05MtEw3-kXBOEZmZqXA4ZkyoCFMJoPbdUBrfVmYjbTV6aIuOHm4NxYSxrCgTv54jXvNbsTX9xFZvL-bCr7KMlVn8s3rmxsSCoEE_fOmIybwGI_R-8rBOUVjeHqXLH1S1pb_rQg/s1600/manuel+mejia+jr+-++VueConfTO+2019++%25282%2529.jpg" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" data-original-height="1200" data-original-width="1600" height="300" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsowhyN05MtEw3-kXBOEZmZqXA4ZkyoCFMJoPbdUBrfVmYjbTV6aIuOHm4NxYSxrCgTv54jXvNbsTX9xFZvL-bCr7KMlVn8s3rmxsSCoEE_fOmIybwGI_R-8rBOUVjeHqXLH1S1pb_rQg/s400/manuel+mejia+jr+-++VueConfTO+2019++%25282%2529.jpg" width="400"></a></td></tr><tr><td class="tr-caption" style="text-align: center;"><span style="font-family: &quot;arial&quot; , &quot;helvetica&quot; , sans-serif; font-size: large;">And why not? A picture with Evan You 😁</span></td></tr></tbody></table>
+<figure class="post-figure">
+  <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsowhyN05MtEw3-kXBOEZmZqXA4ZkyoCFMJoPbdUBrfVmYjbTV6aIuOHm4NxYSxrCgTv54jXvNbsTX9xFZvL-bCr7KMlVn8s3rmxsSCoEE_fOmIybwGI_R-8rBOUVjeHqXLH1S1pb_rQg/s1600/manuel+mejia+jr+-++VueConfTO+2019++%25282%2529.jpg" target="_blank" rel="noopener noreferrer">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsowhyN05MtEw3-kXBOEZmZqXA4ZkyoCFMJoPbdUBrfVmYjbTV6aIuOHm4NxYSxrCgTv54jXvNbsTX9xFZvL-bCr7KMlVn8s3rmxsSCoEE_fOmIybwGI_R-8rBOUVjeHqXLH1S1pb_rQg/s400/manuel+mejia+jr+-++VueConfTO+2019++%25282%2529.jpg" alt="Manuel Mejia Jr with Evan You at VueConf Toronto 2019" width="400" height="300" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>And why not? A picture with Evan You 😁</figcaption>
+</figure>

@@ -4,7 +4,11 @@ pubDate: "2017-06-20T17:28:00Z"
 description: ""
 ---
 
-[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWpHTqfVteBNELO36viKgasjUUjeKvS3Vne48thWc0hZqXsQmJbs099uMjeefRcxLVmKnJOD399_cC5qv8xfJgXlZC7_4sAF7g4c6N_dNayQpv7iebm0M3wcHGMSJ2ma9XmBa68nc2zqg/s320/blogging-meme.png)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWpHTqfVteBNELO36viKgasjUUjeKvS3Vne48thWc0hZqXsQmJbs099uMjeefRcxLVmKnJOD399_cC5qv8xfJgXlZC7_4sAF7g4c6N_dNayQpv7iebm0M3wcHGMSJ2ma9XmBa68nc2zqg/s1600/blogging-meme.png)
+<figure class="post-figure">
+  <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWpHTqfVteBNELO36viKgasjUUjeKvS3Vne48thWc0hZqXsQmJbs099uMjeefRcxLVmKnJOD399_cC5qv8xfJgXlZC7_4sAF7g4c6N_dNayQpv7iebm0M3wcHGMSJ2ma9XmBa68nc2zqg/s1600/blogging-meme.png" target="_blank" rel="noopener noreferrer">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWpHTqfVteBNELO36viKgasjUUjeKvS3Vne48thWc0hZqXsQmJbs099uMjeefRcxLVmKnJOD399_cC5qv8xfJgXlZC7_4sAF7g4c6N_dNayQpv7iebm0M3wcHGMSJ2ma9XmBa68nc2zqg/s320/blogging-meme.png" alt="Blogging meme" width="320" height="213" loading="eager" decoding="async" />
+  </a>
+</figure>
 
   
   
@@ -22,7 +26,7 @@ Ok, I will copy-paste that from my [personal website](http://manuelmejiajr.com/)
 
 **Why am I blogging again?**
 
-Back in 2008, I met Ubuntu while I was taking a Cisco course, I fell in love with it and after one year I started a blog with some friends about Linux and everything related. I was blogging for about 4 years, but as an effect of the market in my country where Microsoft is very predominant, I lost the interest for blogging about Linux and abandoned [Richard Stallman](https://en.wikipedia.org/wiki/Richard_Stallman)’[s](https://en.wikipedia.org/wiki/Richard_Stallman) [i](https://en.wikipedia.org/wiki/Richard_Stallman)d[e](https://en.wikipedia.org/wiki/Richard_Stallman)a and his evangelism. At that time there weren't too many jobs demanding people who knew about Linux. So probably you would have died of hunger.
+Back in 2008, I met Ubuntu while I was taking a Cisco course, I fell in love with it and after one year I started a blog with some friends about Linux and everything related. I was blogging for about 4 years, but as an effect of the market in my country where Microsoft is very predominant, I lost the interest for blogging about Linux and abandoned [Richard Stallman](https://en.wikipedia.org/wiki/Richard_Stallman)’[s](https://en.wikipedia.org/wiki/Richard_Stallman) idea and his evangelism. At that time there weren't too many jobs demanding people who knew about Linux. So probably you would have died of hunger.
 
   
 
