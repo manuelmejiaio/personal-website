@@ -1,12 +1,12 @@
 ---
 title: "Transformers: The Architecture Behind Today's AI Boom"
-pubDate: "2026-05-20T12:00:00Z"
+pubDate: "2026-05-21T12:00:00Z"
 description: "How the Transformer replaced RNNs, what GPT really means, and why attention scaled from a 2017 paper to GPT-3."
 featured: true
 ---
 
 <figure class="post-lead-image">
-  <img src="/images/blog/optimus-prime-pixel.png" alt="16-bit pixel art portrait of Optimus Prime" width="256" height="256" loading="eager" decoding="async" />
+  <img src="/images/blog/transformers-lead-pixel.png" alt="16-bit pixel art banner with Optimus Prime, Bumblebee, and Starscream side by side" width="1536" height="1024" loading="eager" decoding="async" />
 </figure>
 
 In my <a href="/blog/2026/02/whats-actually-happening-inside-llm" target="_blank" rel="noopener noreferrer">last post</a>, we pulled back the curtain on how Large Language Models (LLMs) convert text into numbers and use probability to predict the next token. I wrapped up that piece by pointing out that the current AI explosion isn't driven by entirely new math, but rather by three specific ingredients: massive data, cheap compute, and a game-changing architecture called the **Transformer**.
@@ -15,13 +15,13 @@ If modern LLMs are the blockbuster hits defining the current tech landscape, the
 
 Before the Transformer arrived, AI's ability to handle human language was hitting a massive engineering wall. Let's look at why this architecture changed everything, how it handles data internally without getting lost in academic jargon, and how we went from a single 2017 research paper to the massive models we use every single day.
 
-## Deconstructing the Buzzword: What is a GPT?
+## Deconstructing GPT
 
-We use the term "GPT" constantly, but as developers, it helps to strip away the marketing layer and look at the technical acronym:
+We hear the term “GPT” everywhere now, but before going deeper, it’s worth stripping away the marketing layer and understanding what the acronym actually means:
 
-* **Generative:** At its core, the model is built to generate new data. Given a sequence of text, its sole job is to output a probability distribution for what comes next.
-* **Pre-trained:** Before a model can act as a helpful coding assistant or chatbot, it goes through a massive unsupervised learning phase on a mountain of raw internet data. It learns the foundational syntax, patterns, and structure of human knowledge *before* any human fine-tunes it for specific tasks.
-* **Transformer:** This is the underlying neural network architecture. It's the engine that makes the "Generative" and "Pre-trained" parts scale so incredibly well.
+* **G**enerative: At its core, the model is built to generate new data. Given a sequence of text, its sole job is to output a probability distribution for what comes next.
+* **P**re-trained: Before a model can act as a helpful coding assistant or chatbot, it goes through a massive unsupervised learning phase on a mountain of raw internet data. It learns the foundational syntax, patterns, and structure of human knowledge *before* any human fine-tunes it for specific tasks.
+* **T**ransformer: This is the underlying neural network architecture. It's the engine that makes the "Generative" and "Pre-trained" parts scale so incredibly well.
 
 ## The Origin Story: Attention Is All You Need
 
@@ -40,11 +40,16 @@ The Transformer paper threw out recurrence entirely. Instead of moving through t
 
 ## How It Works Internally (The High-Level Data Flow)
 
+<figure class="post-figure">
+  <img src="/images/blog/transformer-architecture.png" alt="Diagram of the Transformer architecture: token embeddings, alternating Attention and Multilayer Perceptron blocks with many repetitions, then output probabilities" width="2284" height="1006" loading="lazy" decoding="async" />
+  <figcaption>Diagram from 3Blue1Brown</figcaption>
+</figure>
+
 When you pass text into a Transformer, the internal data pipeline looks like a highly optimized assembly line:
 
 ### 1. Tokens to High-Dimensional Vectors
 
-As we established last time, text is broken down into tokens (numbers). The Transformer looks up these tokens in a massive **Embedding Matrix**. This turns each token into a vector in a high-dimensional space (for instance, GPT-3 uses 12,288 dimensions). In this space, directions carry semantic meaning—words with similar vibes or grammatical roles sit closer together.
+As we established last time, text is broken down into tokens (numbers). The Transformer looks up these tokens in a massive **Embedding Matrix**. This turns each token into a vector in a high-dimensional space (for instance, GPT-3 uses 12,288 dimensions). In this space, directions carry semantic meaning-words with similar vibes or grammatical roles sit closer together.
 
 ### 2. The Self-Attention Block
 
@@ -56,7 +61,7 @@ To make this happen, every single vector creates three smaller vectors using spe
 * **Key (K):** Think of this as a token responding: *"Here is what I contain."*
 * **Value (V):** This is the actual information the token passes along if a Query matches its Key.
 
-The model calculates the dot product of the **Queries** and **Keys** across all tokens to build an **Attention Pattern**—a giant grid scoring exactly how much every word should care about every other word in the prompt.
+The model calculates the dot product of the **Queries** and **Keys** across all tokens to build an **Attention Pattern** a giant grid scoring exactly how much every word should care about every other word in the prompt.
 
 This is how the model handles context beautifully. If the model sees the word *"mole,"* the attention mechanism looks across the sequence. If it spots terms like *"biopsy"* or *"skin,"* the attention pattern updates the vector for *"mole"* to point toward a medical definition. If it spots *"carbon dioxide,"* the vector is pulled toward chemistry.
 
@@ -64,20 +69,19 @@ This is how the model handles context beautifully. If the model sees the word *"
 
 Once the attention weights are settled, the vectors ingest their respective **Value** updates. They are then run in parallel through a feed-forward layer (a Multi-Layer Perceptron).
 
-This entire sequence—attention talking, followed by parallel math updates—repeats across dozens of stacked layers. By the time the data reaches the final layer, the original, context-free vector has soaked up a hyper-nuanced meaning of the entire prompt.
+This entire sequence-attention talking, followed by parallel math updates and repeats across dozens of stacked layers. By the time the data reaches the final layer, the original, context-free vector has soaked up a hyper-nuanced meaning of the entire prompt.
 
-## Mind-Boggling Transformer Facts
+## Transformer Facts
 
-* **The Context Window Bottleneck:** Because the attention pattern requires every token to look at every other token, the matrix is a square grid (N × N). If you double the number of tokens a model can accept at once (its context window), the computational math doesn't double—it quadruples. This is why scaling context windows is one of the toughest infrastructure challenges in AI engineering.
-* **It's Just Massive Matrix Multiplication:** Strip away the hype, and almost all of the actual computation inside a model like ChatGPT is just giant piles of Matrix-Vector products. In GPT-3, its famous 175 billion weights are organized into roughly 28,000 distinct matrices, but they all boil down to just 8 functional categories of operations.
-* **The Brains vs. The Passenger:** It helps to draw a sharp line between the data and the weights. The text data you type flows through the layers as temporary variables. The weights (the matrices) are the static, permanent structures learned during training that act as the model's actual brains, dictating how those variables are transformed.
+* **It's Just Massive Matrix Multiplication:** Strip away the hype, and almost all of the actual computation inside a model like ChatGPT is just giant piles of Matrix-Vector products. For example, in GPT-3, its famous 175 billion weights are organized into roughly 28,000 distinct matrices, but they all boil down to just 8 functional categories of operations.
+* **Bigger Models Are Mostly the Same Recipe, Bigger:** GPT-1 → GPT-2 → GPT-3 did not require inventing a new kind of machine each time. Same core idea (Transformer + predict next token), more weights and more data. A lot of the "AI revolution" is scale and engineering, not a new trick every year.
 
 ## From a 2017 Paper to GPT-3: The Scaling Experiments
 
 Once Google proved the Transformer architecture worked for translation, OpenAI realized it could be used for something much bigger: scaling up text generation across the entire internet.
 
 * **GPT-1 (2018):** OpenAI proved that stacking Transformers and forcing them to play the "predict the next token" game on unlabelled data allowed the model to naturally learn syntax, grammar, and basic facts without explicit supervision.
-* **GPT-2 (2019):** They scaled the architecture up to 1.5 billion parameters. The model began displaying "zero-shot" capabilities—meaning it could solve tasks it wasn't specifically trained to do, simply by predicting patterns. The stories it generated were starting to look coherent, though they still occasionally went off the rails.
+* **GPT-2 (2019):** They scaled the architecture up to 1.5 billion parameters. The model began displaying "zero-shot" capabilities-meaning it could solve tasks it wasn't specifically trained to do, simply by predicting patterns. The stories it generated were starting to look coherent, though they still occasionally went off the rails.
 * **GPT-3 (2020):** This was the massive paradigm shift. Without modifying the fundamental math introduced in the 2017 Transformer paper, OpenAI scaled the network to 175 billion parameters. At this size, quantity became quality. The sheer scale unlocked emergent properties: coherent long-form writing, basic reasoning simulation, and the ability to write executable code.
 
 ## The Foundation of Modern AI
@@ -90,7 +94,19 @@ By formatting everything as token vectors and throwing out specialized sequentia
 
 ## Want to see the math in action?
 
-If you are like me and need to visually see how data flows to truly understand it, I highly recommend stepping away from text and watching these brilliant, visually driven deep-dives by 3Blue1Brown. They show exactly how these vectors shift, how the attention grid is calculated, and how the matrices work under the hood:
+If you need to see how data flows to truly understand it, these videos by 3Blue1Brown are worth watching. They show exactly how these vectors shift, how the attention grid is calculated, and how the matrices work under the hood:
 
-* Watch Chapter 5: <a href="https://www.youtube.com/watch?v=wjZofJX0v4M" target="_blank" rel="noopener noreferrer">Transformers, the tech behind LLMs</a>
-* Watch Chapter 6: <a href="https://www.youtube.com/watch?v=eMlx5fFNoYc" target="_blank" rel="noopener noreferrer">Attention in transformers, step-by-step</a>
+<div class="post-video-embeds">
+  <figure class="post-video-embed">
+    <div class="post-video-embed__frame">
+      <iframe src="https://www.youtube-nocookie.com/embed/wjZofJX0v4M" title="Chapter 5: Transformers, the tech behind LLMs" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+    <figcaption>Chapter 5: Transformers, the tech behind LLMs</figcaption>
+  </figure>
+  <figure class="post-video-embed">
+    <div class="post-video-embed__frame">
+      <iframe src="https://www.youtube-nocookie.com/embed/eMlx5fFNoYc" title="Chapter 6: Attention in transformers, step-by-step" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+    <figcaption>Chapter 6: Attention in transformers, step-by-step</figcaption>
+  </figure>
+</div>
