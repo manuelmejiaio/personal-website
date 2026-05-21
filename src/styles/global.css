@@ -744,6 +744,18 @@ article h1 {
   color: var(--text);
 }
 
+.prose .post-lead-image {
+  margin: 0 0 1.25rem;
+  text-align: center;
+}
+
+.prose .post-lead-image img {
+  width: min(16rem, 100%);
+  height: auto;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
 article time {
   font-size: 1rem;
   color: var(--muted);

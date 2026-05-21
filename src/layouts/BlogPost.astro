@@ -1,5 +1,6 @@
 ---
 import BaseLayout from './BaseLayout.astro'
+import { formatBlogDate } from '../lib/blog'
 
 interface Props {
   title: string
@@ -25,7 +26,7 @@ const metaDescription = description?.trim() || undefined
       <header>
         <h1>{title}</h1>
         <time datetime={pubDate.toISOString()}>
-          {pubDate.toLocaleDateString('en-US', {
+          {formatBlogDate(pubDate, {
             year: 'numeric',
             month: 'long',
             day: 'numeric',

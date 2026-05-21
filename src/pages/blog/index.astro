@@ -1,7 +1,7 @@
 ---
 import { getCollection } from 'astro:content'
 import BaseLayout from '../../layouts/BaseLayout.astro'
-import { blogPostPath } from '../../lib/blog'
+import { blogPostPath, formatBlogDate } from '../../lib/blog'
 
 const posts = (await getCollection('blog')).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
@@ -25,7 +25,7 @@ const posts = (await getCollection('blog')).sort(
               <a href={blogPostPath(post.slug)}>
                 <span class="blog-index__post-title">{post.data.title}</span>
                 <time datetime={post.data.pubDate.toISOString()}>
-                  {post.data.pubDate.toLocaleDateString('en-US', {
+                  {formatBlogDate(post.data.pubDate, {
                     year: 'numeric',
                     month: 'short',
                     day: 'numeric',

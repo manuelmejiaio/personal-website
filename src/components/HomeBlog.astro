@@ -1,16 +1,12 @@
 ---
 import { getCollection } from 'astro:content'
-import { blogPostPath } from '../lib/blog'
+import { blogPostPath, formatBlogDate } from '../lib/blog'
 
 const posts = (await getCollection('blog'))
   .filter((post) => post.data.featured)
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
 
-const dateFormat: Intl.DateTimeFormatOptions = {
-  year: 'numeric',
-  month: 'short',
-  day: 'numeric',
-}
+
 ---
 
 <section class="home-posts" id="featured">
@@ -21,7 +17,11 @@ const dateFormat: Intl.DateTimeFormatOptions = {
           <a href={blogPostPath(post.slug)}>
             <span class="home-posts__post-title">{post.data.title}</span>
             <time datetime={post.data.pubDate.toISOString()}>
-              {post.data.pubDate.toLocaleDateString('en-US', dateFormat)}
+              {formatBlogDate(post.data.pubDate, {
+                year: 'numeric',
+                month: 'short',
+                day: 'numeric',
+              })}
             </time>
           </a>
         </li>
