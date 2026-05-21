@@ -133,6 +133,20 @@ html *::-moz-selection {
   }
 }
 
+@media (max-width: 639px) {
+  .page-main--post {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .page-main--post > .post-panel {
+    max-width: none;
+    border-radius: 0;
+    border-left: none;
+    border-right: none;
+  }
+}
+
 /* —— Site nav —— */
 .site-nav {
   position: relative;
