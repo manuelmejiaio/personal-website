@@ -4,7 +4,7 @@
         var theme = stored === 'light' || stored === 'dark' ? stored : 'dark'
         document.documentElement.setAttribute('data-theme', theme)
       })()
-    </script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="/favicon.ico"><title>Inside an LLM - Lessons from MIT’s Intro to Deep Learning</title><link rel="canonical" href="https://manuelmejia.io/blog/2026/02/whats-actually-happening-inside-llm"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/_astro/global.BiTodbrC.css"><script async src="https://www.googletagmanager.com/gtag/js?id=UA-119694085-1"></script><script>
+    </script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="/favicon.ico"><title>Inside an LLM - Lessons from MIT’s Intro to Deep Learning</title><link rel="canonical" href="https://manuelmejia.io/blog/2026/02/whats-actually-happening-inside-llm"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/_astro/global.OehhK_Eq.css"><script async src="https://www.googletagmanager.com/gtag/js?id=UA-119694085-1"></script><script>
       window.dataLayer = window.dataLayer || []
       function gtag() {
         dataLayer.push(arguments)
@@ -44,7 +44,11 @@
       setTheme(next)
     })
   })()
-</script> <button type="button" class="site-nav__toggle" aria-expanded="false" aria-controls="site-nav-menu" aria-label="Open menu"> <span class="site-nav__toggle-label">Menu</span> <span class="site-nav__toggle-icon" aria-hidden="true"></span> </button> </div> </nav>  <main class="page-main page-main--post">  <div class="post-panel"> <a class="back" href="/blog">← All posts</a> <article> <header> <h1>Inside an LLM - Lessons from MIT’s Intro to Deep Learning</h1> <time datetime="2026-02-09T21:21:00.000Z"> February 9, 2026 </time> </header> <div class="prose">  <p><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmOH3XvWC3a175lERxA6-p9KKm8fCZP1k_eEh-byFGPnW0KaERl_D5XLOPChrDWMtnxeBF3zQTLB82-aKjmBN01Vpl2R7zqtDTIERvb91oKOHBm15UyqooDpx_9doVr7MRhUQU9SG3VZn-tAtReaOkgGSs3fNfoIlUO7FAPdw19IjZPSLsa8ASYgrCLls/s1534/llms.png"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmOH3XvWC3a175lERxA6-p9KKm8fCZP1k_eEh-byFGPnW0KaERl_D5XLOPChrDWMtnxeBF3zQTLB82-aKjmBN01Vpl2R7zqtDTIERvb91oKOHBm15UyqooDpx_9doVr7MRhUQU9SG3VZn-tAtReaOkgGSs3fNfoIlUO7FAPdw19IjZPSLsa8ASYgrCLls/w640-h316/llms.png" alt=""></a></p>
+</script> <button type="button" class="site-nav__toggle" aria-expanded="false" aria-controls="site-nav-menu" aria-label="Open menu"> <span class="site-nav__toggle-label">Menu</span> <span class="site-nav__toggle-icon" aria-hidden="true"></span> </button> </div> </nav>  <main class="page-main page-main--post">  <div class="post-panel"> <a class="back" href="/blog">← All posts</a> <article> <header> <h1>Inside an LLM - Lessons from MIT’s Intro to Deep Learning</h1> <time datetime="2026-02-09T21:21:00.000Z"> February 9, 2026 </time> </header> <div class="prose">  <figure class="post-figure">
+  <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmOH3XvWC3a175lERxA6-p9KKm8fCZP1k_eEh-byFGPnW0KaERl_D5XLOPChrDWMtnxeBF3zQTLB82-aKjmBN01Vpl2R7zqtDTIERvb91oKOHBm15UyqooDpx_9doVr7MRhUQU9SG3VZn-tAtReaOkgGSs3fNfoIlUO7FAPdw19IjZPSLsa8ASYgrCLls/s1534/llms.png" target="_blank" rel="noopener noreferrer">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmOH3XvWC3a175lERxA6-p9KKm8fCZP1k_eEh-byFGPnW0KaERl_D5XLOPChrDWMtnxeBF3zQTLB82-aKjmBN01Vpl2R7zqtDTIERvb91oKOHBm15UyqooDpx_9doVr7MRhUQU9SG3VZn-tAtReaOkgGSs3fNfoIlUO7FAPdw19IjZPSLsa8ASYgrCLls/s1534/llms.png" alt="Diagram of large language model concepts" width="1534" height="758" loading="eager" decoding="async">
+  </a>
+</figure>
 <p>Lately, we’ve all been fascinated by this AI explosion and how large language models (LLMs) like GPT, Gemini, Claude and others are shaping the future. Even though most people on tech have a rough idea of how LLMs work, I wanted to go deeper. I’m the kind of person who needs to understand how things work on the inside, the kind of kid who broke toys just to see what was inside.</p>
 <p>So when a friend of mine told me to take <a href="https://introtodeeplearning.com/">MIT 6.S191, “Introduction to Deep Learning,”</a> I was in. He took the 2024 version, and I watched the 2025 lectures, mainly because the 2026 ones weren’t available yet. The course is organized by MIT CSAIL and is led by well-known names in the AI space like Alexander Amini and Ava Amani.</p>
 <p>The structure of the course is simple but effective: lectures to explain the core ideas, paired with hands-on labs where you actually see those ideas working in code. It’s not just theory, you’re constantly connecting concepts to real models.</p>
@@ -63,21 +67,27 @@
 <h2 id="tokens-how-text-becomes-numbers">Tokens: How Text Becomes Numbers</h2>
 <p>Here’s the part that really made it click for me. Language models don’t actually see words. They see tokens, which are just numbers that represent pieces of text.</p>
 <p>When you type, “What is the capital of France?”, the model never sees that sentence. Internally, it’s broken into tokens and converted into something like:</p>
-<p>“What”    → 421</p>
-<p>“is”      → 318</p>
-<p>“the”     → 262</p>
-<p>“capital” → 1097</p>
-<p>“of”      → 286</p>
-<p>“France”  → 1421</p>
-<p>”?”       → 30</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>"What"    → 421</span></span>
+<span class="line"><span>"is"      → 318</span></span>
+<span class="line"><span>"the"     → 262</span></span>
+<span class="line"><span>"capital" → 1097</span></span>
+<span class="line"><span>"of"      → 286</span></span>
+<span class="line"><span>"France"  → 1421</span></span>
+<span class="line"><span>"?"       → 30</span></span>
+<span class="line"><span></span></span></code></pre>
 <p>So to the model, the question is really just:</p>
-<p>[421, 318, 262, 1097, 286, 1421, 30]</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>[421, 318, 262, 1097, 286, 1421, 30]</span></span>
+<span class="line"><span></span></span></code></pre>
 <p>Those numbers are the input. This explains a lot of LLM behavior: why wording matters so much, why small prompt changes can lead to very different answers, and why a model can sound confident while still being wrong. It’s not thinking about France, it’s predicting what usually comes next after a number sequence like this.</p>
 <p>At its core, large language models are doing extremely advanced autocomplete, just at a massive scale.</p>
 <h2 id="how-machines-learn-to-see">How Machines Learn to See</h2>
 <p>Images are very different from text, and the course explains why you can’t treat pixels like a spreadsheet. Instead of looking at the whole image at once, models learn small patterns first, like edges and corners, then shapes, and eventually objects.</p>
 <p>This layered approach explains how AI can recognize faces or objects even when images aren’t perfect. It’s not memorizing pictures. It’s learning visual patterns step by step, much like humans do, just with more math and fewer opinions.</p>
-<p><a href="https://blogger.googleusercontent.com/img/a/AVvXsEhkgu_pZojXhgpWyG_tGGe3dPJQAoPcV__1kb73abLB5thBom6h12-WDHEjvlIoGvSJm07W0TpaPdp3tTvdwKXnTMPDwdwNVzxKElnh3X9yxkXelJXhBE2PovYUarbrJwK0ZcpY0u-U0MXQFFmofoOSGOSnvQ2Haz3VFPT85ZhLxzqkK1xAxxmcWuivaUk"><img src="https://blogger.googleusercontent.com/img/a/AVvXsEhkgu_pZojXhgpWyG_tGGe3dPJQAoPcV__1kb73abLB5thBom6h12-WDHEjvlIoGvSJm07W0TpaPdp3tTvdwKXnTMPDwdwNVzxKElnh3X9yxkXelJXhBE2PovYUarbrJwK0ZcpY0u-U0MXQFFmofoOSGOSnvQ2Haz3VFPT85ZhLxzqkK1xAxxmcWuivaUk=w640-h390" alt=""></a></p>
+<figure class="post-figure">
+  <a href="https://blogger.googleusercontent.com/img/a/AVvXsEhkgu_pZojXhgpWyG_tGGe3dPJQAoPcV__1kb73abLB5thBom6h12-WDHEjvlIoGvSJm07W0TpaPdp3tTvdwKXnTMPDwdwNVzxKElnh3X9yxkXelJXhBE2PovYUarbrJwK0ZcpY0u-U0MXQFFmofoOSGOSnvQ2Haz3VFPT85ZhLxzqkK1xAxxmcWuivaUk" target="_blank" rel="noopener noreferrer">
+    <img src="https://blogger.googleusercontent.com/img/a/AVvXsEhkgu_pZojXhgpWyG_tGGe3dPJQAoPcV__1kb73abLB5thBom6h12-WDHEjvlIoGvSJm07W0TpaPdp3tTvdwKXnTMPDwdwNVzxKElnh3X9yxkXelJXhBE2PovYUarbrJwK0ZcpY0u-U0MXQFFmofoOSGOSnvQ2Haz3VFPT85ZhLxzqkK1xAxxmcWuivaUk" alt="Illustration of how convolutional networks learn visual features in layers" width="640" height="390" loading="lazy" decoding="async">
+  </a>
+</figure>
 <h2 id="generative-models-creating-new-things">Generative Models: Creating New Things</h2>
 <p>So far, models were mostly focused on answering questions like “what is this?”. Then the course flips the question to something more interesting: “can we create something new?”.</p>
 <p>Generative models don’t memorize examples and replay them. Instead, they learn the structure and patterns behind the data, like shapes in images, rhythms in music, or grammar in language. Once they learn those patterns, they can generate entirely new examples that still feel familiar.</p>
@@ -90,7 +100,12 @@
 <p>Once you understand feedback and rewards, fine-tuning starts to make a lot more sense. A pre-trained model is very general, it has learned from massive amounts of data across many topics. Fine-tuning is the process of nudging that model toward specific behaviors using your own examples.</p>
 <p>The big advantage is consistency. Instead of repeating long instructions every time, the model behaves the way you want by default. This works especially well for internal tools, customer support bots, or assistants focused on a specific domain.</p>
 <p>The trade-off is flexibility. If the fine-tuning data is biased, outdated, or incomplete, the model will confidently repeat those mistakes. Fine-tuning also requires more effort than simple prompting.</p>
-<p>Prompting is telling the model what to do each time. Fine-tuning is changing the model’s habits.<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxgTb-G7npMBRXk8SOOezpZKcxgvC1WBoF7SgtosJLzjwVtbF0u6Tx30cj7MMdgJ8cLjeuJjQLzPjBSXabFuYy_ww1Q3q3rvQpIjsLZjU9NrRBEC4EErU__j47zJwFo9nMa6rTjW09zLPke4Mg_mR8ccvbZGe9-NEknlyCCcozsnRtM_yrpVYzcfqbYL8/s680/fine-tune.png"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxgTb-G7npMBRXk8SOOezpZKcxgvC1WBoF7SgtosJLzjwVtbF0u6Tx30cj7MMdgJ8cLjeuJjQLzPjBSXabFuYy_ww1Q3q3rvQpIjsLZjU9NrRBEC4EErU__j47zJwFo9nMa6rTjW09zLPke4Mg_mR8ccvbZGe9-NEknlyCCcozsnRtM_yrpVYzcfqbYL8/w640-h268/fine-tune.png" alt=""></a></p>
+<p>Prompting is telling the model what to do each time. Fine-tuning is changing the model’s habits.</p>
+<figure class="post-figure">
+  <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxgTb-G7npMBRXk8SOOezpZKcxgvC1WBoF7SgtosJLzjwVtbF0u6Tx30cj7MMdgJ8cLjeuJjQLzPjBSXabFuYy_ww1Q3q3rvQpIjsLZjU9NrRBEC4EErU__j47zJwFo9nMa6rTjW09zLPke4Mg_mR8ccvbZGe9-NEknlyCCcozsnRtM_yrpVYzcfqbYL8/s680/fine-tune.png" target="_blank" rel="noopener noreferrer">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxgTb-G7npMBRXk8SOOezpZKcxgvC1WBoF7SgtosJLzjwVtbF0u6Tx30cj7MMdgJ8cLjeuJjQLzPjBSXabFuYy_ww1Q3q3rvQpIjsLZjU9NrRBEC4EErU__j47zJwFo9nMa6rTjW09zLPke4Mg_mR8ccvbZGe9-NEknlyCCcozsnRtM_yrpVYzcfqbYL8/s680/fine-tune.png" alt="Diagram comparing prompting and fine-tuning" width="680" height="285" loading="lazy" decoding="async">
+  </a>
+</figure>
 <p>Transformers</p>
 <p>Modern LLMs are almost always built on transformers. The key idea is attention, a mechanism that lets the model look back across your prompt and decide which earlier tokens matter most right now. Instead of trying to carry a fragile “memory” forward (like older RNNs), a transformer constantly re-weights the context and pulls the most relevant pieces into focus.</p>
 <p>This approach became the default after the 2017 research paper “<a href="https://en.wikipedia.org/wiki/Attention_Is_All_You_Need">Attention Is All You Need</a>”, which introduced the transformer architecture and showed you could model language effectively without recurrence. From there, the path to today’s LLM boom was basically: transformers + lots of data + lots of compute. Once scaling got cheap enough and training got big enough, the “next token prediction” trick started producing systems that felt like they could reason, write, and chat, even though under the hood it’s still attention-powered pattern prediction.</p>

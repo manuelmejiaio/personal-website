@@ -5,7 +5,11 @@ description: ""
 featured: true
 ---
 
-[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmOH3XvWC3a175lERxA6-p9KKm8fCZP1k_eEh-byFGPnW0KaERl_D5XLOPChrDWMtnxeBF3zQTLB82-aKjmBN01Vpl2R7zqtDTIERvb91oKOHBm15UyqooDpx_9doVr7MRhUQU9SG3VZn-tAtReaOkgGSs3fNfoIlUO7FAPdw19IjZPSLsa8ASYgrCLls/w640-h316/llms.png)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmOH3XvWC3a175lERxA6-p9KKm8fCZP1k_eEh-byFGPnW0KaERl_D5XLOPChrDWMtnxeBF3zQTLB82-aKjmBN01Vpl2R7zqtDTIERvb91oKOHBm15UyqooDpx_9doVr7MRhUQU9SG3VZn-tAtReaOkgGSs3fNfoIlUO7FAPdw19IjZPSLsa8ASYgrCLls/s1534/llms.png)
+<figure class="post-figure">
+  <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmOH3XvWC3a175lERxA6-p9KKm8fCZP1k_eEh-byFGPnW0KaERl_D5XLOPChrDWMtnxeBF3zQTLB82-aKjmBN01Vpl2R7zqtDTIERvb91oKOHBm15UyqooDpx_9doVr7MRhUQU9SG3VZn-tAtReaOkgGSs3fNfoIlUO7FAPdw19IjZPSLsa8ASYgrCLls/s1534/llms.png" target="_blank" rel="noopener noreferrer">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmOH3XvWC3a175lERxA6-p9KKm8fCZP1k_eEh-byFGPnW0KaERl_D5XLOPChrDWMtnxeBF3zQTLB82-aKjmBN01Vpl2R7zqtDTIERvb91oKOHBm15UyqooDpx_9doVr7MRhUQU9SG3VZn-tAtReaOkgGSs3fNfoIlUO7FAPdw19IjZPSLsa8ASYgrCLls/s1534/llms.png" alt="Diagram of large language model concepts" width="1534" height="758" loading="eager" decoding="async" />
+  </a>
+</figure>
 
   
 
@@ -33,7 +37,7 @@ Deep learning emerges when you stack massive numbers of these simple units into 
 
 ## Sequential Thinking: Why Order Matters
 
-Most data we deal with has a specific order, like sentences or music. This is where Recurrent Neural Networks (RNNs) come in. Unlike a model that looks at each input in isolation, an RNN has a kind of short-term memory that keeps track of what came before.
+Most data we deal with has a specific order, like sentences or music. This is where **Recurrent Neural Networks (RNNs)** come in. Unlike a model that looks at each input in isolation, an RNN has a kind of short-term memory that keeps track of what came before.
 
 This explains why early chatbots struggled to stay on topic. They could follow a sentence for a bit, but if things got too long, they would forget how the conversation started. If you’ve ever used an old chatbot that suddenly went off the rails, this is why.
 
@@ -41,7 +45,7 @@ This explains why early chatbots struggled to stay on topic. They could follow a
 
 ## What a Language Model Really Is
 
-This lecture strips away much of the hype and mystery. At its core, a language model does one simple thing: given everything it has seen so far, it predicts what should come next. 
+This lecture strips away much of the hype and mystery. At its core, a language model does one simple thing: **given everything it has seen so far, it predicts what should come next.** 
 
 There is no built-in understanding or stored knowledge in the human sense, just probabilities over sequences of words. The power comes from scale. Trained on massive amounts of text, the model becomes extremely good at detecting patterns in language. When those matching abilities are pushed far enough, the results begin to look like reasoning, conversation, and even creativity, even though underneath it all, the mechanism is still just the next token prediction.
 
@@ -53,23 +57,21 @@ Here’s the part that really made it click for me. Language models don’t actu
 
 When you type, “What is the capital of France?”, the model never sees that sentence. Internally, it’s broken into tokens and converted into something like:
 
-"What"    → 421
-
-"is"      → 318
-
-"the"     → 262
-
+```
+"What"    → 421
+"is"      → 318
+"the"     → 262
 "capital" → 1097
-
-"of"      → 286
-
-"France"  → 1421
-
-"?"       → 30
+"of"      → 286
+"France"  → 1421
+"?"       → 30
+```
 
 So to the model, the question is really just:
 
-\[421, 318, 262, 1097, 286, 1421, 30\]
+```
+[421, 318, 262, 1097, 286, 1421, 30]
+```
 
 Those numbers are the input. This explains a lot of LLM behavior: why wording matters so much, why small prompt changes can lead to very different answers, and why a model can sound confident while still being wrong. It’s not thinking about France, it’s predicting what usually comes next after a number sequence like this.
 
@@ -83,7 +85,11 @@ Images are very different from text, and the course explains why you can’t tre
 
 This layered approach explains how AI can recognize faces or objects even when images aren’t perfect. It’s not memorizing pictures. It’s learning visual patterns step by step, much like humans do, just with more math and fewer opinions.
 
-[![](https://blogger.googleusercontent.com/img/a/AVvXsEhkgu_pZojXhgpWyG_tGGe3dPJQAoPcV__1kb73abLB5thBom6h12-WDHEjvlIoGvSJm07W0TpaPdp3tTvdwKXnTMPDwdwNVzxKElnh3X9yxkXelJXhBE2PovYUarbrJwK0ZcpY0u-U0MXQFFmofoOSGOSnvQ2Haz3VFPT85ZhLxzqkK1xAxxmcWuivaUk=w640-h390)](https://blogger.googleusercontent.com/img/a/AVvXsEhkgu_pZojXhgpWyG_tGGe3dPJQAoPcV__1kb73abLB5thBom6h12-WDHEjvlIoGvSJm07W0TpaPdp3tTvdwKXnTMPDwdwNVzxKElnh3X9yxkXelJXhBE2PovYUarbrJwK0ZcpY0u-U0MXQFFmofoOSGOSnvQ2Haz3VFPT85ZhLxzqkK1xAxxmcWuivaUk)
+<figure class="post-figure">
+  <a href="https://blogger.googleusercontent.com/img/a/AVvXsEhkgu_pZojXhgpWyG_tGGe3dPJQAoPcV__1kb73abLB5thBom6h12-WDHEjvlIoGvSJm07W0TpaPdp3tTvdwKXnTMPDwdwNVzxKElnh3X9yxkXelJXhBE2PovYUarbrJwK0ZcpY0u-U0MXQFFmofoOSGOSnvQ2Haz3VFPT85ZhLxzqkK1xAxxmcWuivaUk" target="_blank" rel="noopener noreferrer">
+    <img src="https://blogger.googleusercontent.com/img/a/AVvXsEhkgu_pZojXhgpWyG_tGGe3dPJQAoPcV__1kb73abLB5thBom6h12-WDHEjvlIoGvSJm07W0TpaPdp3tTvdwKXnTMPDwdwNVzxKElnh3X9yxkXelJXhBE2PovYUarbrJwK0ZcpY0u-U0MXQFFmofoOSGOSnvQ2Haz3VFPT85ZhLxzqkK1xAxxmcWuivaUk" alt="Illustration of how convolutional networks learn visual features in layers" width="640" height="390" loading="lazy" decoding="async" />
+  </a>
+</figure>
 
   
 
@@ -99,11 +105,9 @@ An interesting fact is that the same core idea powers very different tools. The 
 
 ## The 3 Ways Models Learn
 
-Supervised learning is the most straightforward. The model is trained with examples that already have the correct answers. You show it an input and the expected output, like an image labeled “cat” or “dog”, and it learns to map inputs to the right labels. Most early machine learning systems worked this way.
-
-Unsupervised learning removes the labels. The model is given raw data and asked to find patterns on its own. Instead of being told what’s correct, it looks for structure, like grouping similar items together or discovering hidden relationships. This is useful when you don’t know ahead of time what patterns exist in the data.
-
-Reinforcement learning is learning through trial and error. The model takes actions, observes the outcome, and receives feedback as rewards or penalties. Over time, it learns which actions lead to better results. This approach is commonly used in games, robotics, and in training AI systems to follow human preferences, which is why it plays a role in shaping how assistants like ChatGPT behave.
+* **Supervised learning** is the most straightforward. The model is trained with examples that already have the correct answers. You show it an input and the expected output, like an image labeled “cat” or “dog”, and it learns to map inputs to the right labels. Most early machine learning systems worked this way.
+* **Unsupervised learning** removes the labels. The model is given raw data and asked to find patterns on its own. Instead of being told what’s correct, it looks for structure, like grouping similar items together or discovering hidden relationships. This is useful when you don’t know ahead of time what patterns exist in the data.
+* **Reinforcement learning** is learning through trial and error. The model takes actions, observes the outcome, and receives feedback as rewards or penalties. Over time, it learns which actions lead to better results. This approach is commonly used in games, robotics, and in training AI systems to follow human preferences, which is why it plays a role in shaping how assistants like ChatGPT behave.
 
   
 
@@ -115,11 +119,17 @@ The big advantage is consistency. Instead of repeating long instructions every t
 
 The trade-off is flexibility. If the fine-tuning data is biased, outdated, or incomplete, the model will confidently repeat those mistakes. Fine-tuning also requires more effort than simple prompting.
 
-Prompting is telling the model what to do each time. Fine-tuning is changing the model’s habits.[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxgTb-G7npMBRXk8SOOezpZKcxgvC1WBoF7SgtosJLzjwVtbF0u6Tx30cj7MMdgJ8cLjeuJjQLzPjBSXabFuYy_ww1Q3q3rvQpIjsLZjU9NrRBEC4EErU__j47zJwFo9nMa6rTjW09zLPke4Mg_mR8ccvbZGe9-NEknlyCCcozsnRtM_yrpVYzcfqbYL8/w640-h268/fine-tune.png)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxgTb-G7npMBRXk8SOOezpZKcxgvC1WBoF7SgtosJLzjwVtbF0u6Tx30cj7MMdgJ8cLjeuJjQLzPjBSXabFuYy_ww1Q3q3rvQpIjsLZjU9NrRBEC4EErU__j47zJwFo9nMa6rTjW09zLPke4Mg_mR8ccvbZGe9-NEknlyCCcozsnRtM_yrpVYzcfqbYL8/s680/fine-tune.png)
+Prompting is telling the model what to do each time. Fine-tuning is changing the model’s habits.
+
+<figure class="post-figure">
+  <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxgTb-G7npMBRXk8SOOezpZKcxgvC1WBoF7SgtosJLzjwVtbF0u6Tx30cj7MMdgJ8cLjeuJjQLzPjBSXabFuYy_ww1Q3q3rvQpIjsLZjU9NrRBEC4EErU__j47zJwFo9nMa6rTjW09zLPke4Mg_mR8ccvbZGe9-NEknlyCCcozsnRtM_yrpVYzcfqbYL8/s680/fine-tune.png" target="_blank" rel="noopener noreferrer">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxgTb-G7npMBRXk8SOOezpZKcxgvC1WBoF7SgtosJLzjwVtbF0u6Tx30cj7MMdgJ8cLjeuJjQLzPjBSXabFuYy_ww1Q3q3rvQpIjsLZjU9NrRBEC4EErU__j47zJwFo9nMa6rTjW09zLPke4Mg_mR8ccvbZGe9-NEknlyCCcozsnRtM_yrpVYzcfqbYL8/s680/fine-tune.png" alt="Diagram comparing prompting and fine-tuning" width="680" height="285" loading="lazy" decoding="async" />
+  </a>
+</figure>
 
   
 
-Transformers
+## Transformers
 
 Modern LLMs are almost always built on transformers. The key idea is attention, a mechanism that lets the model look back across your prompt and decide which earlier tokens matter most right now. Instead of trying to carry a fragile “memory” forward (like older RNNs), a transformer constantly re-weights the context and pulls the most relevant pieces into focus.
 
@@ -134,6 +144,6 @@ This approach became the default after the 2017 research paper “[Attention Is 
 This course doesn’t teach you how to build ChatGPT from scratch, what it does teach you is how to understand it. It gives you the mental models needed to see what’s really happening under the hood, from neural networks and tokens to learning through feedback.
 
   
-Once you start seeing those patterns, AI feels less like magic and more like engineering. It’s still impressive and powerful, but it stops being mysterious. You can reason about its strengths, its limits, and why it behaves the way it does.  
+Once you start seeing those patterns, AI feels **less like magic and more like engineering**. It’s still impressive and powerful, but it stops being mysterious. You can reason about its strengths, its limits, and why it behaves the way it does.  
   
 If you’re curious about AI and you want something more solid than hype threads and hot takes, I really recommend going through the lectures and labs. Even if you don’t plan to train models for a living, the payoff is huge, you’ll understand what these tools are actually doing, and you’ll use them a lot more confidently.

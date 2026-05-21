@@ -748,6 +748,10 @@ article h1 {
   margin: 0 0 1.25rem;
 }
 
+.prose .post-figure a {
+  display: block;
+}
+
 .prose .post-figure img {
   display: block;
   width: 100%;
