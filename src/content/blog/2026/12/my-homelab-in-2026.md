@@ -7,7 +7,7 @@ featured: true
 
 As 2026 comes to an end, I wanted to close the year by talking about one of the personal tech projects I've enjoyed the most this year: my homelab.
 
-What started as an experiment to understand how far I could go with local AI has slowly evolved into my own little infrastructure, a place where I can run services, build automations, experiment with AI agents, and, most importantly, learn.
+I built it to see how far I could get with local AI. Over the year, those experiments led me to run my own services, automate things I used to do by hand, and build AI workflows I could use day to day.
 
 Let's dive in.
 
@@ -48,7 +48,7 @@ That's when I decided to build a dedicated environment for local AI experimentat
 
 I wanted something compact, modular, relatively energy-efficient, and powerful enough to handle different workloads.
 
-My homelab runs on two GMKtec K8 Plus mini PCs, each set up as its own server. I use one for personal projects and the other for work.
+My homelab runs on two GMKtec K8 Plus mini PCs, each set up as its own server.
 
 ### 1. The Mini PCs: GMKtec K8 Plus
 
@@ -104,13 +104,9 @@ My entire homelab is relatively small, which is exactly what I wanted.
 
 ## The Original Architecture
 
-Initially, I kept GPU-heavy model inference separate from the apps that used it. That gave me room to experiment with local models alongside the other services I was running.
+When I set up the two K8s, I dedicated one to running local models. I wanted model inference to have the machine's CPU, RAM, and external GPU to itself. The second K8 ran Docker containers and general-purpose services, including the apps I used to interact with the models.
 
-I used Ollama to run local models and Open WebUI to interact with them. I also experimented with LM Studio, trying models from the Qwen, Gemma, and GPT-OSS families and varying quantization levels and context sizes.
-
-It was fascinating to see these models running on hardware that was physically sitting in my house.
-
-No external AI API was needed for inference. I could disconnect from the internet and still interact with the models.
+I ran models with Ollama and interacted with them through Open WebUI. I also tried LM Studio and experimented with Qwen, Gemma, and GPT-OSS models at different quantization levels and context sizes. It was fascinating to see them running on hardware sitting in my house. I could disconnect from the internet and still use the models.
 
 ## Local LLMs vs. Frontier Models
 
@@ -130,31 +126,21 @@ For summarization, text classification, simple automations, and tasks involving 
 
 My time is part of the cost, too. A cloud model that solves a problem in minutes can be cheaper than a local model that needs several attempts and manual corrections. More GPUs and VRAM could help, but at some point I have to ask myself whether I'm solving a problem or just buying more hardware.
 
-Open-weight models and hardware will keep improving, so my answer may change. For now, I use local models when privacy, offline access, or control matter most, and frontier models when I need stronger reasoning or more reliable results.
+Open-weight models and hardware will keep improving, so what makes sense to run locally will keep changing.
 
 ## Running AI Models Locally vs. Running AI Agents Locally
 
-These are two very different things.
+Once I started building agents, I cared more about what they could do than where the model ran. I realized I could run an agent and its workflow on my own infrastructure, then call a hosted model when the task needed more reasoning.
 
-Initially, my focus was heavily on running the models themselves. Eventually, I became more interested in what I could actually accomplish with AI.
+Today, I use local models for smaller jobs like summarizing text, classifying it, or handling a simple automation. For more demanding tasks, I often use hosted models like Claude through APIs and coding tools like Codex.
 
-Interestingly enough, my dedicated GPU, which was initially one of the main reasons for building this homelab, is now one of its least-used components.
+Running an agent on my own infrastructure gives me control over the workflow and the tools it can use. Anything I send to a hosted model still leaves that environment, so I take that into account when I'm working with sensitive data.
 
-My focus has shifted from **hosting the intelligence to hosting the infrastructure that makes use of that intelligence.**
-
-You don't necessarily need to run an LLM locally to run an AI agent locally.
-
-You can run an agent on your own server, give it access to the tools it needs, and use a frontier model for reasoning.
-
-The model provides the intelligence, but your infrastructure provides the environment in which that intelligence operates.
-
-Of course, any information sent to that model is still leaving your infrastructure, which is an important distinction when dealing with sensitive data.
-
-To me, this hybrid approach makes a lot of sense right now. I can take advantage of powerful AI models without having to maintain the expensive computational infrastructure required to run them, while still having control over my applications, agents, and workflows.
+The external GPU gets less use than I expected, but the two servers have taken on more jobs than I originally planned.
 
 ## How My Homelab Has Evolved
 
-Toward the end of the year, I reorganized the homelab around two kinds of work. One server is for personal projects and self-hosted apps. The other is for work and AI-powered engineering experiments.
+As I found more uses for the homelab, I reorganized the same two K8s around what I do with them. One is now my personal server, and the other is my work server.
 
 ### Personal Server
 
@@ -200,7 +186,6 @@ It's not all sunshine and rainbows. Running your own infrastructure comes with r
 ### The Cons
 
 - **Initial investment:** Hardware isn't free, particularly if you start getting into dedicated GPUs.
-- **Electricity:** Running multiple machines around the clock comes at a cost.
 - **Maintenance:** Updates, backups, hardware failures, and troubleshooting are your responsibility.
 - **Security:** You're responsible for protecting your infrastructure and everything that has access to it.
 - **Reliability:** A power outage, an internet disruption, or a hardware failure can affect your services.
