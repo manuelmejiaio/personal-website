@@ -48,7 +48,7 @@ That's when I decided to build a dedicated environment for local AI experimentat
 
 I wanted something compact, modular, relatively energy-efficient, and powerful enough to handle different workloads.
 
-I ended up with two GMKtec K8 Plus mini PCs.
+My homelab runs on two GMKtec K8 Plus mini PCs, each set up as its own server. I use one for personal projects and the other for work.
 
 ### 1. The Mini PCs: GMKtec K8 Plus
 
@@ -174,15 +174,35 @@ To me, this hybrid approach makes a lot of sense right now. I can take advantage
 
 ## How My Homelab Has Evolved
 
-Towards the end of the year, I started using the homelab for a wider range of projects. On the self-hosting side, I've been exploring Immich for photo management, along with backups, home automation, and daily briefings.
+Toward the end of the year, I reorganized the homelab around two kinds of work. One server is for personal projects and self-hosted apps. The other is for work and AI-powered engineering experiments.
+
+### Personal Server
+
+I use this K8 for personal projects and services that can run in the background. Here are some of the things I've been working on or exploring.
+
+- Self-hosted photo management with Immich.
+- Personal file storage and backups.
+- Home monitoring and automation.
+- Personal AI assistants.
+- Automated notifications and daily briefings.
 
 I particularly like the idea of having software that works for me in the background, even when my laptop is closed.
 
 Why should I have to open an application and manually check something every day if a service can do it for me and notify me when something actually needs my attention?
 
-I've also been exploring how AI agents can help with code review, research, and repetitive engineering tasks. As I try more of these ideas, I want clear boundaries around the data and tools each project can use.
+### Work Server
 
-This is probably the area of my homelab that will evolve the most in 2027.
+I use the other K8 to experiment with AI agents and software development workflows. I'm exploring what agents can do for tasks like these.
+
+- Code and pull request reviews.
+- Technical investigations and research.
+- Gathering and prioritizing information.
+- Scheduled tasks and reporting.
+- Repetitive engineering tasks.
+
+I'm exploring the Claude Agent SDK for building agents and the Model Context Protocol (MCP) for connecting them to tools.
+
+Having a separate work server helps me set clearer boundaries around the data and tools each project can use. This is probably the area of my homelab that will evolve the most in 2027.
 
 ## The Pros and Cons of Having a Homelab
 
