@@ -1,5 +1,5 @@
 ---
-title: "My Homelab in 2026: From Running Local LLMs to Building My Own Infrastructure"
+title: "My Homelab: The 2026 Journey"
 pubDate: "2026-12-29T15:26:33Z"
 description: "What started as an experiment with local LLMs became a two-machine homelab for self-hosting, automation, and AI agents."
 featured: true
