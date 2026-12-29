@@ -68,6 +68,7 @@ Both machines share essentially the same specifications:
 | Memory | 32 GB DDR5 per machine |
 | Integrated graphics | AMD Radeon 780M |
 | Storage | 1 TB SSD / 500 GB SSD |
+| Operating system | Ubuntu Server |
 
 One of the things I really like about these mini PCs is how much computing power you can get from such a small device.
 
@@ -107,7 +108,7 @@ My entire homelab is relatively small, which is exactly what I wanted.
 
 Initially, I kept GPU-heavy model inference separate from the apps that used it. That gave me room to experiment with local models alongside the other services I was running.
 
-I experimented with different models, quantization levels, model architectures, context sizes, and inference tools. Qwen, Gemma, GPT-OSS, Ollama, LM Studio, Open WebUI, among others.
+I used Ollama to run local models and Open WebUI to interact with them. I also experimented with LM Studio, trying models from the Qwen, Gemma, and GPT-OSS families and varying quantization levels and context sizes.
 
 It was fascinating to see these models running on hardware that was physically sitting in my house.
 
@@ -177,7 +178,7 @@ To me, this hybrid approach makes a lot of sense right now. I can take advantage
 
 ## How My Homelab Has Evolved
 
-Towards the end of the year, I started using the homelab for a wider range of projects, from self-hosted apps to software development experiments.
+Towards the end of the year, I started using the homelab for a wider range of projects. On the self-hosting side, I've been exploring Immich for photo management, along with backups, home automation, and daily briefings.
 
 I particularly like the idea of having software that works for me in the background, even when my laptop is closed.
 
@@ -219,7 +220,7 @@ Running a web application on your home server is one thing. Running an autonomou
 
 What happens if someone gains unauthorized access to that machine? What happens if an agent executes something it shouldn't? How do you detect unusual activity while you're sleeping?
 
-These are some of the questions I'm currently working through.
+I'm exploring service health checks, alerts for unusual sign-ins, and file integrity monitoring. I want those checks to tell me when something needs my attention.
 
 We tend to focus a lot on making AI agents more capable, giving them more tools, more permissions, and more autonomy. But I think we should be putting just as much effort into securing the environments in which they operate.
 
