@@ -9,8 +9,6 @@ As 2026 comes to an end, I wanted to close the year by talking about one of the 
 
 What started as an experiment to understand how far I could go with local AI has slowly evolved into my own little infrastructure, a place where I can run services, build automations, experiment with AI agents, and, most importantly, learn.
 
-The funny thing is that what I'm using it for today is quite different from what I originally had in mind.
-
 Let's dive in.
 
 <figure class="post-figure">
@@ -100,7 +98,7 @@ This also gives me some flexibility. If I want to upgrade the GPU in the future,
 
 ### 3. The Network
 
-I went with a small Gigabit Ethernet switch to give the mini PCs a reliable wired connection.
+Nothing fancy here. I went with a small Gigabit Ethernet switch to give the mini PCs a reliable wired connection.
 
 My entire homelab is relatively small, which is exactly what I wanted.
 
