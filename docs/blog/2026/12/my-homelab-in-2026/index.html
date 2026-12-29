@@ -46,7 +46,6 @@
   })()
 </script> <button type="button" class="site-nav__toggle" aria-expanded="false" aria-controls="site-nav-menu" aria-label="Open menu"> <span class="site-nav__toggle-label">Menu</span> <span class="site-nav__toggle-icon" aria-hidden="true"></span> </button> </div> </nav>  <main class="page-main page-main--post">  <div class="post-panel"> <a class="back" href="/blog">← All posts</a> <article> <header> <h1>My Homelab: The 2026 Journey</h1> <time datetime="2026-12-29T15:26:33.000Z"> December 29, 2026 </time> </header> <div class="prose">  <p>As 2026 comes to an end, I wanted to close the year by talking about one of the personal tech projects I’ve enjoyed the most this year: my homelab.</p>
 <p>What started as an experiment to understand how far I could go with local AI has slowly evolved into my own little infrastructure, a place where I can run services, build automations, experiment with AI agents, and, most importantly, learn.</p>
-<p>The funny thing is that what I’m using it for today is quite different from what I originally had in mind.</p>
 <p>Let’s dive in.</p>
 <figure class="post-figure">
   <img src="/images/blog/homelab-2026/homelab-setup-public.webp" alt="Mesh desktop rack with an Ethernet switch above two mini PCs and an external graphics card below" width="1080" height="1440" loading="eager" decoding="async" style="max-width: min(100%, 31rem)">
@@ -132,7 +131,7 @@
 <p>I specifically went with the 16 GB version of the GPU because, when dealing with local LLMs, the amount of VRAM available can make a huge difference in the models you’re able to run.</p>
 <p>This also gives me some flexibility. If I want to upgrade the GPU in the future, I don’t necessarily have to replace the entire computer.</p>
 <h3 id="3-the-network">3. The Network</h3>
-<p>I went with a small Gigabit Ethernet switch to give the mini PCs a reliable wired connection.</p>
+<p>Nothing fancy here. I went with a small Gigabit Ethernet switch to give the mini PCs a reliable wired connection.</p>
 <p>My entire homelab is relatively small, which is exactly what I wanted.</p>
 <h2 id="the-original-architecture">The Original Architecture</h2>
 <p>Initially, I kept GPU-heavy model inference separate from the apps that used it. That gave me room to experiment with local models alongside the other services I was running.</p>
