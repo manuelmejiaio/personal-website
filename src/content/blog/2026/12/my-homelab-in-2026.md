@@ -114,13 +114,7 @@ No external AI API was needed for inference. I could disconnect from the interne
 
 ## Local LLMs vs. Frontier Models
 
-After spending several months experimenting with local LLMs, one of the biggest questions I kept asking myself was: does it actually make sense to run my own models?
-
-Well, it depends on what you're trying to accomplish.
-
-There is something fascinating about downloading an open-weight model, running it on your own hardware, and interacting with it without depending on an external provider. Your data can stay on your machine, you have control over the model, and you don't have to worry about external API rate limits.
-
-But there are trade-offs.
+After several months of running local LLMs, I kept asking myself whether it was worth running my own models. For me, the answer depends on the task. I like being able to run an open-weight model on my own hardware, keep my data local when I need to, and work offline without API rate limits.
 
 | | Local LLMs | Frontier Cloud LLMs |
 |---|---|---|
@@ -132,25 +126,11 @@ But there are trade-offs.
 | Control | Greater control over the model and environment | Subject to provider policies and limitations |
 | Model upgrades | You manage them | Managed by the provider |
 
-For tasks like summarization, text classification, simple automations, and processing sensitive information, local models can be perfectly sufficient.
+For summarization, text classification, simple automations, and tasks involving sensitive data, local models can be enough. I notice the difference most when I'm working with large codebases, tackling complex engineering problems, or asking agents to carry out several steps reliably.
 
-However, when I start dealing with complex software engineering problems, large codebases, advanced reasoning, or agents that need to execute multiple steps reliably, the difference becomes much more noticeable.
+My time is part of the cost, too. A cloud model that solves a problem in minutes can be cheaper than a local model that needs several attempts and manual corrections. More GPUs and VRAM could help, but at some point I have to ask myself whether I'm solving a problem or just buying more hardware.
 
-And there's another factor we sometimes overlook: the value of our time.
-
-If a more capable model can solve a complex problem in a few minutes, while a smaller local model requires multiple attempts, additional prompting, and manual corrections, which one is actually cheaper?
-
-Running a model locally doesn't necessarily mean running it for free.
-
-Could I invest in more GPUs and more VRAM? Absolutely. But at some point, you have to ask yourself whether you're solving an actual problem or just buying more hardware.
-
-Of course, open-weight models will continue to improve, and hardware will become more capable. What isn't practical on my hardware today might be completely reasonable a couple of years from now.
-
-For now, though, I've stopped looking at local AI and cloud AI as competing alternatives. I see them as complementary technologies.
-
-Use local models where privacy, independence, and control matter most. Use frontier models where intelligence, reasoning, and reliability make the biggest difference.
-
-The objective shouldn't be to run everything locally just because we can. It should be to use the right technology for the problem we're trying to solve.
+Open-weight models and hardware will keep improving, so my answer may change. For now, I use local models when privacy, offline access, or control matter most, and frontier models when I need stronger reasoning or more reliable results.
 
 ## Running AI Models Locally vs. Running AI Agents Locally
 
