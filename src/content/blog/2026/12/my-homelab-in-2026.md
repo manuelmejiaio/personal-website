@@ -112,8 +112,6 @@ It was fascinating to see these models running on hardware that was physically s
 
 No external AI API was needed for inference. I could disconnect from the internet and still interact with the models.
 
-But after spending months experimenting with local LLMs, I came to a realization.
-
 ## Local LLMs vs. Frontier Models
 
 After spending several months experimenting with local LLMs, one of the biggest questions I kept asking myself was: does it actually make sense to run my own models?
