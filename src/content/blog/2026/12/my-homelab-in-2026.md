@@ -7,7 +7,7 @@ featured: true
 
 As 2026 comes to an end, I wanted to close the year by talking about one of the personal tech projects I've enjoyed the most this year: my homelab.
 
-I built it around a GPU. By December, that GPU was one of the least-used parts of the setup. Now my two mini PCs run my services and automations and give me a place to build AI agents for personal projects and work.
+At first, I was curious how fast a local model could answer a prompt. A few months later, I was more interested in what my homelab could get done while my laptop was closed.
 
 Let's dive in.
 
