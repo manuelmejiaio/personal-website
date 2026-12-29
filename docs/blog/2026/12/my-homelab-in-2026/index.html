@@ -49,7 +49,7 @@
 <p>The funny thing is that what I’m using it for today is quite different from what I originally had in mind.</p>
 <p>Let’s dive in.</p>
 <figure class="post-figure">
-  <img src="/images/blog/homelab-2026/homelab-setup.webp" alt="Mesh desktop rack with an Ethernet switch above two mini PCs and an external graphics card below" width="1080" height="1440" loading="eager" decoding="async" style="max-width: min(100%, 31rem)">
+  <img src="/images/blog/homelab-2026/homelab-setup-public.webp" alt="Mesh desktop rack with an Ethernet switch above two mini PCs and an external graphics card below" width="1080" height="1440" loading="eager" decoding="async" style="max-width: min(100%, 31rem)">
   <figcaption>My homelab setup with two GMKtec mini PCs, a TP-Link switch, and the external GPU.</figcaption>
 </figure>
 <h2 id="what-is-a-homelab">What Is a Homelab?</h2>
@@ -74,7 +74,7 @@
 <p>I ended up with two GMKtec K8 Plus mini PCs.</p>
 <h3 id="1-the-mini-pcs-gmktec-k8-plus">1. The Mini PCs: GMKtec K8 Plus</h3>
 <figure class="post-figure">
-  <img src="/images/blog/homelab-2026/gmktec-k8-plus.webp" alt="A GMKtec K8 Plus held in one hand, showing its front ports and green power button" width="1080" height="1440" loading="lazy" decoding="async" style="max-width: min(100%, 31rem)">
+  <img src="/images/blog/homelab-2026/gmktec-k8-plus-public.webp" alt="A GMKtec K8 Plus held in one hand, showing its front ports and green power button" width="1080" height="1440" loading="lazy" decoding="async" style="max-width: min(100%, 31rem)">
   <figcaption>One of the GMKtec K8 Plus mini PCs, with the OCuLink port visible on the front.</figcaption>
 </figure>
 <p>Both machines share essentially the same specifications:</p>
@@ -107,11 +107,7 @@
 
 
 
-
-
-
-
-<table><thead><tr><th>Component</th><th>Specification</th></tr></thead><tbody><tr><td>Processor</td><td>AMD Ryzen 7 8845HS</td></tr><tr><td>CPU cores</td><td>8 cores / 16 threads</td></tr><tr><td>Memory</td><td>32 GB DDR5 per machine</td></tr><tr><td>Integrated graphics</td><td>AMD Radeon 780M</td></tr><tr><td>Storage</td><td>1 TB SSD / 500 GB SSD</td></tr><tr><td>Operating system</td><td>Ubuntu Server 26.04 LTS</td></tr></tbody></table>
+<table><thead><tr><th>Component</th><th>Specification</th></tr></thead><tbody><tr><td>Processor</td><td>AMD Ryzen 7 8845HS</td></tr><tr><td>CPU cores</td><td>8 cores / 16 threads</td></tr><tr><td>Memory</td><td>32 GB DDR5 per machine</td></tr><tr><td>Integrated graphics</td><td>AMD Radeon 780M</td></tr><tr><td>Storage</td><td>1 TB SSD / 500 GB SSD</td></tr></tbody></table>
 <p>One of the things I really like about these mini PCs is how much computing power you can get from such a small device.</p>
 <p>For running Docker containers, databases, web applications, background services, and automations, they’re more than capable for my needs.</p>
 <p>But there’s another interesting feature that made me choose this particular model: OCuLink.</p>
@@ -125,21 +121,17 @@
 <li><strong>Connection:</strong> OCuLink.</li>
 </ul>
 <figure class="post-figure">
-  <img src="/images/blog/homelab-2026/rtx-5060-ti-dock.webp" alt="Close-up of the ASUS dual-fan graphics card and power supply on the external GPU dock" width="1440" height="1080" loading="lazy" decoding="async">
+  <img src="/images/blog/homelab-2026/rtx-5060-ti-dock-public.webp" alt="Close-up of the ASUS dual-fan graphics card and power supply on the external GPU dock" width="1440" height="1080" loading="lazy" decoding="async">
   <figcaption>The ASUS RTX 5060 Ti mounted in the MINISFORUM DEG1 dock beside its MSI power supply.</figcaption>
 </figure>
 <p>OCuLink allows me to connect a desktop graphics card directly to the mini PC through a PCIe connection.</p>
 <p>I specifically went with the 16 GB version of the GPU because, when dealing with local LLMs, the amount of VRAM available can make a huge difference in the models you’re able to run.</p>
 <p>This also gives me some flexibility. If I want to upgrade the GPU in the future, I don’t necessarily have to replace the entire computer.</p>
 <h3 id="3-the-network">3. The Network</h3>
-<p>Both machines are connected through a TP-Link 8-port Gigabit Ethernet switch.</p>
-<p>Nothing particularly fancy here. I wanted a reliable wired connection between the servers and the rest of my home network.</p>
+<p>I went with a small Gigabit Ethernet switch to give the mini PCs a reliable wired connection.</p>
 <p>My entire homelab is relatively small, which is exactly what I wanted.</p>
 <h2 id="the-original-architecture">The Original Architecture</h2>
-<p>Initially, I divided the responsibilities between the two machines:</p>
-<p><strong>K8-AI:</strong> A dedicated AI inference server running Ollama, connected to the external NVIDIA GPU.</p>
-<p><strong>K8-Server:</strong> A general-purpose server responsible for running applications and services, including Open WebUI, which communicated with the AI server.</p>
-<p>The idea was to separate the computationally expensive workloads from the applications consuming them.</p>
+<p>Initially, I kept GPU-heavy model inference separate from the apps that used it. That gave me room to experiment with local models alongside the other services I was running.</p>
 <p>I experimented with different models, quantization levels, model architectures, context sizes, and inference tools. Qwen, Gemma, GPT-OSS, Ollama, LM Studio, Open WebUI, among others.</p>
 <p>It was fascinating to see these models running on hardware that was physically sitting in my house.</p>
 <p>No external AI API was needed for inference. I could disconnect from the internet and still interact with the models.</p>
@@ -211,37 +203,15 @@
 <p>Interestingly enough, my dedicated GPU, which was initially one of the main reasons for building this homelab, is now one of its least-used components.</p>
 <p>My focus has shifted from <strong>hosting the intelligence to hosting the infrastructure that makes use of that intelligence.</strong></p>
 <p>You don’t necessarily need to run an LLM locally to run an AI agent locally.</p>
-<p>You can have an agent running on your own server, with access to a controlled set of tools, files, databases, and applications, while using a frontier model from providers like OpenAI, Anthropic, or Google for its reasoning capabilities.</p>
+<p>You can run an agent on your own server, give it access to the tools it needs, and use a frontier model for reasoning.</p>
 <p>The model provides the intelligence, but your infrastructure provides the environment in which that intelligence operates.</p>
 <p>Of course, any information sent to that model is still leaving your infrastructure, which is an important distinction when dealing with sensitive data.</p>
 <p>To me, this hybrid approach makes a lot of sense right now. I can take advantage of powerful AI models without having to maintain the expensive computational infrastructure required to run them, while still having control over my applications, agents, and workflows.</p>
 <h2 id="how-my-homelab-has-evolved">How My Homelab Has Evolved</h2>
-<p>Towards the end of the year, I reorganized my infrastructure into two separate environments.</p>
-<h3 id="k8-personal">K8-Personal</h3>
-<p>This machine is dedicated to personal projects, self-hosted applications, family-related services, and experimentation.</p>
-<p>Some of the things I’ve been working on or exploring include:</p>
-<ul>
-<li>Self-hosted photo management with Immich.</li>
-<li>Personal data storage and backups.</li>
-<li>Home monitoring and automation.</li>
-<li>Personal AI assistants.</li>
-<li>Automated notifications and daily briefings.</li>
-</ul>
+<p>Towards the end of the year, I started using the homelab for a wider range of projects, from self-hosted apps to software development experiments.</p>
 <p>I particularly like the idea of having software that works for me in the background, even when my laptop is closed.</p>
 <p>Why should I have to open an application and manually check something every day if a service can do it for me and notify me when something actually needs my attention?</p>
-<h3 id="k8-work">K8-Work</h3>
-<p>This machine is dedicated to professional workflows and AI-powered productivity.</p>
-<p>I’m particularly interested in building agents that can assist with things like:</p>
-<ul>
-<li>Code and pull request reviews.</li>
-<li>Software development workflows.</li>
-<li>Technical investigations.</li>
-<li>Information gathering and prioritization.</li>
-<li>Scheduled tasks and reporting.</li>
-<li>Repetitive engineering processes.</li>
-</ul>
-<p>Tools like the Claude Agent SDK and the Model Context Protocol (MCP) are particularly interesting to me in this context.</p>
-<p>Having two physically separate machines also allows me to establish clearer boundaries between my personal and professional environments, especially when it comes to data, credentials, and permissions.</p>
+<p>I’ve also been exploring how AI agents can help with code review, research, and repetitive engineering tasks. As I try more of these ideas, I want clear boundaries around the data and tools each project can use.</p>
 <p>This is probably the area of my homelab that will evolve the most in 2027.</p>
 <h2 id="the-pros-and-cons-of-having-a-homelab">The Pros and Cons of Having a Homelab</h2>
 <p>It’s not all sunshine and rainbows. Running your own infrastructure comes with responsibilities that you don’t necessarily have when consuming cloud services.</p>
@@ -269,7 +239,6 @@
 <p>Running a web application on your home server is one thing. Running an autonomous AI agent that has access to repositories, files, APIs, and a terminal is a completely different story.</p>
 <p>What happens if someone gains unauthorized access to that machine? What happens if an agent executes something it shouldn’t? How do you detect unusual activity while you’re sleeping?</p>
 <p>These are some of the questions I’m currently working through.</p>
-<p>I’m exploring infrastructure monitoring, unauthorized login detection, file integrity monitoring, independent health checks, and ways to restrict what individual agents can access.</p>
 <p>We tend to focus a lot on making AI agents more capable, giving them more tools, more permissions, and more autonomy. But I think we should be putting just as much effort into securing the environments in which they operate.</p>
 <p>The more capable these agents become, the more important the infrastructure around them becomes.</p>
 <h2 id="do-you-need-a-homelab">Do You Need a Homelab?</h2>
