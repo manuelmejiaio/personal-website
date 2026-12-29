@@ -13,6 +13,11 @@ The funny thing is that what I'm using it for today is quite different from what
 
 Let's dive in.
 
+<figure class="post-figure">
+  <img src="/images/blog/homelab-2026/homelab-setup.webp" alt="Mesh desktop rack with an Ethernet switch above two mini PCs and an external graphics card below" width="1080" height="1440" loading="eager" decoding="async" style="max-width: min(100%, 31rem)" />
+  <figcaption>My homelab setup with two GMKtec mini PCs, a TP-Link switch, and the external GPU.</figcaption>
+</figure>
+
 ## What Is a Homelab?
 
 Think of a homelab as your own little data center at home.
@@ -49,6 +54,11 @@ I ended up with two GMKtec K8 Plus mini PCs.
 
 ### 1. The Mini PCs: GMKtec K8 Plus
 
+<figure class="post-figure">
+  <img src="/images/blog/homelab-2026/gmktec-k8-plus.webp" alt="A GMKtec K8 Plus held in one hand, showing its front ports and green power button" width="1080" height="1440" loading="lazy" decoding="async" style="max-width: min(100%, 31rem)" />
+  <figcaption>One of the GMKtec K8 Plus mini PCs, with the OCuLink port visible on the front.</figcaption>
+</figure>
+
 Both machines share essentially the same specifications:
 
 | Component | Specification |
@@ -76,6 +86,11 @@ Here's what that setup looks like:
 - **External GPU dock:** MINISFORUM DEG1.
 - **Power supply:** MSI MAG A650GL, 650W.
 - **Connection:** OCuLink.
+
+<figure class="post-figure">
+  <img src="/images/blog/homelab-2026/rtx-5060-ti-dock.webp" alt="Close-up of the ASUS dual-fan graphics card and power supply on the external GPU dock" width="1440" height="1080" loading="lazy" decoding="async" />
+  <figcaption>The ASUS RTX 5060 Ti mounted in the MINISFORUM DEG1 dock beside its MSI power supply.</figcaption>
+</figure>
 
 OCuLink allows me to connect a desktop graphics card directly to the mini PC through a PCIe connection.
 
