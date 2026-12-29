@@ -5,9 +5,7 @@ description: "What started as an experiment with local LLMs became a two-machine
 featured: true
 ---
 
-As 2026 comes to an end, I wanted to close the year by talking about one of the personal tech projects I've enjoyed the most this year: my homelab.
-
-At first, I was curious how fast a local model could answer a prompt. A few months later, I was more interested in what my homelab could get done while my laptop was closed.
+As 2026 comes to an end, I wanted to close the year by talking about one of the personal tech projects I’ve enjoyed the most. It gave me a place to try ideas out of curiosity and keep the ones that turned out to be useful: my homelab.
 
 Let's dive in.
 
