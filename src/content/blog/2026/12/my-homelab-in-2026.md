@@ -5,7 +5,9 @@ description: "What started as an experiment with local LLMs became a two-machine
 featured: true
 ---
 
-I built my homelab around a GPU. By December, it was one of the least-used parts of the setup. Now my two mini PCs run my services and automations and give me a place to build AI agents for personal projects and work.
+As 2026 comes to an end, I wanted to close the year by talking about one of the personal tech projects I've enjoyed the most this year: my homelab.
+
+I built it around a GPU. By December, that GPU was one of the least-used parts of the setup. Now my two mini PCs run my services and automations and give me a place to build AI agents for personal projects and work.
 
 Let's dive in.
 
