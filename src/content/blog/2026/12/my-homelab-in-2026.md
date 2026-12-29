@@ -167,7 +167,7 @@ My focus has shifted from **hosting the intelligence to hosting the infrastructu
 
 You don't necessarily need to run an LLM locally to run an AI agent locally.
 
-You can have an agent running on your own server, with access to a controlled set of tools, files, databases, and applications, while using a frontier model from providers like OpenAI, Anthropic, or Google for its reasoning capabilities.
+You can run an agent on your own server, give it access to the tools it needs, and use a frontier model for reasoning.
 
 The model provides the intelligence, but your infrastructure provides the environment in which that intelligence operates.
 
