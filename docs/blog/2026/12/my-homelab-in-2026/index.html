@@ -107,7 +107,11 @@
 
 
 
-<table><thead><tr><th>Component</th><th>Specification</th></tr></thead><tbody><tr><td>Processor</td><td>AMD Ryzen 7 8845HS</td></tr><tr><td>CPU cores</td><td>8 cores / 16 threads</td></tr><tr><td>Memory</td><td>32 GB DDR5 per machine</td></tr><tr><td>Integrated graphics</td><td>AMD Radeon 780M</td></tr><tr><td>Storage</td><td>1 TB SSD / 500 GB SSD</td></tr></tbody></table>
+
+
+
+
+<table><thead><tr><th>Component</th><th>Specification</th></tr></thead><tbody><tr><td>Processor</td><td>AMD Ryzen 7 8845HS</td></tr><tr><td>CPU cores</td><td>8 cores / 16 threads</td></tr><tr><td>Memory</td><td>32 GB DDR5 per machine</td></tr><tr><td>Integrated graphics</td><td>AMD Radeon 780M</td></tr><tr><td>Storage</td><td>1 TB SSD / 500 GB SSD</td></tr><tr><td>Operating system</td><td>Ubuntu Server</td></tr></tbody></table>
 <p>One of the things I really like about these mini PCs is how much computing power you can get from such a small device.</p>
 <p>For running Docker containers, databases, web applications, background services, and automations, they’re more than capable for my needs.</p>
 <p>But there’s another interesting feature that made me choose this particular model: OCuLink.</p>
@@ -132,7 +136,7 @@
 <p>My entire homelab is relatively small, which is exactly what I wanted.</p>
 <h2 id="the-original-architecture">The Original Architecture</h2>
 <p>Initially, I kept GPU-heavy model inference separate from the apps that used it. That gave me room to experiment with local models alongside the other services I was running.</p>
-<p>I experimented with different models, quantization levels, model architectures, context sizes, and inference tools. Qwen, Gemma, GPT-OSS, Ollama, LM Studio, Open WebUI, among others.</p>
+<p>I used Ollama to run local models and Open WebUI to interact with them. I also experimented with LM Studio, trying models from the Qwen, Gemma, and GPT-OSS families and varying quantization levels and context sizes.</p>
 <p>It was fascinating to see these models running on hardware that was physically sitting in my house.</p>
 <p>No external AI API was needed for inference. I could disconnect from the internet and still interact with the models.</p>
 <p>But after spending months experimenting with local LLMs, I came to a realization.</p>
@@ -208,7 +212,7 @@
 <p>Of course, any information sent to that model is still leaving your infrastructure, which is an important distinction when dealing with sensitive data.</p>
 <p>To me, this hybrid approach makes a lot of sense right now. I can take advantage of powerful AI models without having to maintain the expensive computational infrastructure required to run them, while still having control over my applications, agents, and workflows.</p>
 <h2 id="how-my-homelab-has-evolved">How My Homelab Has Evolved</h2>
-<p>Towards the end of the year, I started using the homelab for a wider range of projects, from self-hosted apps to software development experiments.</p>
+<p>Towards the end of the year, I started using the homelab for a wider range of projects. On the self-hosting side, I’ve been exploring Immich for photo management, along with backups, home automation, and daily briefings.</p>
 <p>I particularly like the idea of having software that works for me in the background, even when my laptop is closed.</p>
 <p>Why should I have to open an application and manually check something every day if a service can do it for me and notify me when something actually needs my attention?</p>
 <p>I’ve also been exploring how AI agents can help with code review, research, and repetitive engineering tasks. As I try more of these ideas, I want clear boundaries around the data and tools each project can use.</p>
@@ -238,7 +242,7 @@
 <p>Something I’ve been paying much more attention to lately is security.</p>
 <p>Running a web application on your home server is one thing. Running an autonomous AI agent that has access to repositories, files, APIs, and a terminal is a completely different story.</p>
 <p>What happens if someone gains unauthorized access to that machine? What happens if an agent executes something it shouldn’t? How do you detect unusual activity while you’re sleeping?</p>
-<p>These are some of the questions I’m currently working through.</p>
+<p>I’m exploring service health checks, alerts for unusual sign-ins, and file integrity monitoring. I want those checks to tell me when something needs my attention.</p>
 <p>We tend to focus a lot on making AI agents more capable, giving them more tools, more permissions, and more autonomy. But I think we should be putting just as much effort into securing the environments in which they operate.</p>
 <p>The more capable these agents become, the more important the infrastructure around them becomes.</p>
 <h2 id="do-you-need-a-homelab">Do You Need a Homelab?</h2>
